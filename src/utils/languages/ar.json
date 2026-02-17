@@ -1,0 +1,1071 @@
+{
+    "eCommerce": "التجارة الإلكترونية",
+    "Analytics": "التحليلات",
+    "CRM": "إدارة علاقات العملاء",
+    "Contacts": "جهات الاتصال",
+    "Blogs": "المدونات",
+    "Blog Post": "مشاركة مدونة",
+    "Blog Detail": "تفاصيل المدونة",
+    "Ecommerce": "التجارة الإلكترونية",
+    "Shop": "محل",
+    "List": "قائمة",
+    "Checkout": "الدفع",
+    "Add Product": "أضف منتج",
+    "Edit Product": "تحرير المنتج",
+    "Details": "تفاصيل",
+    "User Profile": "ملف تعريفي للمستخدم",
+    "Profile": "حساب تعريفي",
+    "Followers": "متابعون",
+    "Friends": "أصدقاء",
+    "Gallery": "صالة عرض",
+    "Invoice": "فاتورة",
+    "Create": "يخلق",
+    "Edit": "يحرر",
+    "Notes": "ملحوظات",
+    "Calendar": "تقويم",
+    "Email": "بريد إلكتروني",
+    "Tickets": "التذاكر",
+    "Kanban": "كانبان",
+    "Chats": "الدردشات",
+  
+    "Pricing": "التسعير",
+    "Account Setting": "إعدادات الحساب",
+    "FAQ": "التعليمات",
+    "Widget": "القطعة",
+    "Landingpage": "الصفحة المقصودة",
+    "Roll Base Access": "لفة الوصول إلى القاعدة",
+    "Cards": "بطاقات",
+    "Banners": "لافتات",
+    "Charts": "الرسوم البيانية",
+  
+    "Accordian": "الأكورديون",
+    "Badge": "شارة",
+    "Button": "زر",
+    "Dropdowns": "هبوط قطرة",
+    "Modals": "مشروط",
+    "Tab": "فاتورة غير مدفوعة",
+    "Tooltip": "تلميح",
+    "Dialog": "الحوار",
+    "Menus": "القوائم",
+    "Rating": "تقييم",
+    "Alert": "يُحذًِر",
+    "Progressbar": "شريط التقدم",
+    "Pagination": "ترقيم الصفحات",
+    "Breadcrumbs": "فتات الخبز",
+    "Drawer": "الدرج",
+    "Lists": "القوائم",
+    "Carousel": "دائري",
+    "Spinner": "سبينر",
+    "Avatar": "الصورة الرمزية",
+    "Banner": "راية",
+    "Button Group": "مجموعة الأزرار",
+    "Card": "بطاقة",
+    "Datepicker": "منتقي التاريخ",
+    "Footer": "تذييل",
+    "KBD": "KBD",
+    "Mega Menu": "القائمة الضخمة",
+    "Navbar": "ريط التنقل",
+    "Popover": "البوب",
+    "Ratting": "خشخشة",
+    "Sidebar": "الشريط الجانبي",
+    "Tables": "الجداول",
+    "Timeline": "الجدول الزمني",
+    "Toast": "خبز محمص",
+    "Typography": "الطباعة",
+  
+    "Basic Tables": "الجداول الأساسية",
+    "Striped Rows Table": "جدول الصفوف المخططة",
+    "Hover Table": "تحوم الجدول",
+    "Checkbox Table": "جدول خانة الاختيار",
+  
+    "Line Chart": "خط الرسم البياني",
+    "Gradient Chart": "مخطط التدرج",
+    "Area Chart": "مخطط المنطقة",
+    "Candlestick": "شمعدان",
+    "Column": "عمود",
+    "Doughnut & Pie": "دونات وفطيرة",
+    "Radialbar & Radar": "شريط شعاعي ورادار",
+  
+    "Forms Elements": "عناصر النماذج",
+    "Forms Layouts": "تخطيطات النماذج",
+    "Forms Horizontal": "أشكال أفقية",
+    "Forms Vertical": "النماذج عمودية",
+    "Forms Custom": "نماذج مخصصة",
+    "Form Validation": "التحقق من صحة النموذج",
+  
+    "Login": "تسجيل الدخول",
+    "Side Login": "تسجيل الدخول الجانبي",
+    "Boxed Login": "تسجيل الدخول محاص",
+    "Register": "يسجل",
+    "Side Register": "التسجيل الجانبي",
+    "Boxed Register": "سجل محاصر",
+    "Forgot Password": "هل نسيت كلمة السر",
+    "Side Forgot Pwd": "نسيت الجانب الأشخاص ذوي",
+    "Boxed Forgot Pwd": "محاصر نسيت الأشخاص ذوي الإعاقة",
+    "Two Steps": "خطوتين",
+    "Side Two Steps": "الجانب خطوتين",
+    "Boxed Two Steps": "محاصر خطوتين",
+    "Error": "خطأ",
+    "Maintenance": "صيانة",
+    "Menu Level": "مستوى القائمة",
+    "Level 1": "المستوى 1",
+    "Level 2": "المستوي 2",
+    "Level 3": "مستوى 3",
+    "Widgets": "الحاجيات",
+    "Applications": "التطبيقات",
+    "Form Options": "خيارات النموذج",
+    "Table Variations": "اختلافات الجدول",
+    "Charts Selection": "اختيار الرسوم البيانية",
+  
+    "Auth": "مصادقة",
+    "Others": "آحرون",
+  
+    "Solar Icons": "أيقونات شمسية",
+    "Tabler Icons": "أيقونات الجدول",
+  
+    "Dropdown": "اسقاط",
+    "Disclosure": "الإفصاح",
+    "Tabs": "علامات التبويب",
+    "Transition": "انتقال",
+    "Buttons": "أزرار",
+    "Checkbox": "خانة الاختيار",
+    "Fieldset": "مجموعة الحقول",
+    "Input": "مدخل",
+    "Listbox": "مربع القائمة",
+    "Radio Group": "مجموعة الراديو",
+    "Select": "يختار",
+    "Switch": "يُحوّل",
+    "Textarea": "منطقة النص",
+    "Combobox": "كومبوبوكس",
+  
+    "React Tables": "جداول التفاعل",
+    "Basic": "أساسي",
+    "Dense": "كثيفة",
+    "Sorting": "فرز",
+    "Filtering": "تصفية",
+    "Row Selection":"اختيار الصف",
+    "Column Visibility":"رؤية العمود",
+    "Editable":"قابل للتحرير",
+    "Sticky":"لزجة",
+    "Drag & Drop":"السحب والإسقاط",
+    "Empty":"فارغ",
+    "Expanding":"توسيع",
+    "Umbrella":"مظلة",
+  
+    "Dashboard1": "لوحة القيادة1",
+    "Dashboard2": "لوحة القيادة2",
+    "Dashboard3": "لوحة القيادة3",
+  
+    "Front Pages":"الصفحات الأولى",
+    "Homepage":"الصفحة الرئيسية",
+    "About Us" : "معلومات عنا",
+    "Blog":"مدونة",
+    "Blog Details":"تفاصيل المدونة",
+    "Contact Us":"اتصل بنا",
+    "Portfolio":"مَلَفّ",
+    "Sample Page 1":"صفحة العينة 1",
+    "Sample Page 2":"صفحة العينة 2",
+    "Level 1.1":"المستوى 1.1",
+    "Level 2.1":"المستوى 2.1",
+    "Level 3.1":"المستوى 3.1",
+    "common": {
+        "actions": {
+            "add": "إضافة",
+            "edit": "تعديل",
+            "delete": "حذف",
+            "cancel": "إلغاء",
+            "save": "حفظ",
+            "saving": "جاري الحفظ...",
+            "clear": "مسح",
+            "search": "بحث",
+            "processing": "جاري المعالجة...",
+            "block": "حظر",
+            "unblock": "إلغاء الحظر"
+        },
+        "confirmDelete": {
+            "title": "تأكيد الحذف",
+            "message": "هل أنت متأكد من حذف هذا العنصر؟ لا يمكن التراجع عن هذا الإجراء."
+        },
+        "table": {
+            "loading": "جاري التحميل...",
+            "noData": "لا توجد بيانات",
+            "rows": "صفوف",
+            "page": "صفحة",
+            "of": "من",
+            "goToPage": "انتقل إلى الصفحة",
+            "selected": "محدد"
+        }
+    },
+    "roles": {
+        "list": {
+            "title": "الأدوار",
+            "searchPlaceholder": "البحث عن الأدوار...",
+            "addRole": "إضافة دور"
+        },
+        "form": {
+            "name": {
+                "label": "اسم الدور",
+                "placeholder": "مثال: الاستقبال"
+            },
+            "id": {
+                "label": "معرف الدور (مفتاح فريد)",
+                "placeholder": "مثال: custom_role"
+            },
+            "description": {
+                "label": "الوصف (اختياري)",
+                "placeholder": "وصف قصير"
+            },
+            "permissions": {
+                "title": "الصلاحيات",
+                "description": "قم بالتبديل في رؤوس الوحدات لتحديد جميع خيارات العرض / الإضافة / التعديل / الحذف لهذا القسم.",
+                "selected": "محدد",
+                "clearAll": "مسح الكل",
+                "selectAll": "تحديد الكل"
+            }
+        },
+        "add": {
+            "title": "إضافة دور"
+        },
+        "edit": {
+            "title": "تعديل الدور",
+            "notFound": "الدور غير موجود",
+            "notFoundMessage": "الدور بالمعرف \"{id}\" غير موجود.",
+            "backToRoles": "العودة إلى الأدوار"
+        },
+        "table": {
+            "name": "الاسم",
+            "description": "الوصف",
+            "permissions": "الصلاحيات",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "nameRequired": "اسم الدور مطلوب",
+            "idRequired": "معرف الدور مطلوب",
+            "idExists": "معرف الدور موجود بالفعل"
+        }
+    },
+    "users": {
+        "list": {
+            "title": "المستخدمون",
+            "searchPlaceholder": "البحث عن المستخدمين (الاسم، البريد الإلكتروني، الدور)...",
+            "addUser": "إضافة مستخدم"
+        },
+        "form": {
+            "displayName": {
+                "label": "اسم العرض",
+                "placeholder": "مثال: NF Admin"
+            },
+            "email": {
+                "label": "البريد الإلكتروني",
+                "placeholder": "مثال: admin@nf.local"
+            },
+            "phoneNumber": {
+                "label": "الهاتف (اختياري)",
+                "placeholder": "+20 ..."
+            },
+            "password": {
+                "label": "كلمة المرور",
+                "placeholder": "تعيين كلمة مرور أولية",
+                "placeholderEdit": "اتركه فارغاً للاحتفاظ بالحالي",
+                "keepCurrent": "(اتركه فارغاً للاحتفاظ بالحالي)"
+            },
+            "role": {
+                "label": "الدور",
+                "placeholder": "اختر الدور"
+            },
+            "status": {
+                "label": "الحالة",
+                "placeholder": "اختر الحالة",
+                "active": "نشط",
+                "blocked": "محظور"
+            }
+        },
+        "add": {
+            "title": "إضافة مستخدم"
+        },
+        "edit": {
+            "title": "تعديل المستخدم",
+            "notFound": "المستخدم غير موجود",
+            "notFoundMessage": "المستخدم بالمعرف \"{id}\" غير موجود.",
+            "backToUsers": "العودة إلى المستخدمين"
+        },
+        "table": {
+            "name": "الاسم",
+            "email": "البريد الإلكتروني",
+            "role": "الدور",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "displayNameRequired": "اسم العرض مطلوب",
+            "emailRequired": "البريد الإلكتروني مطلوب",
+            "emailInvalid": "عنوان بريد إلكتروني غير صالح",
+            "emailExists": "البريد الإلكتروني موجود بالفعل",
+            "roleRequired": "الدور مطلوب",
+            "passwordRequired": "كلمة المرور مطلوبة"
+        }
+    },
+    "admin": "الإدارة",
+    "reception": "الاستقبال",
+    "home": "الرئيسية",
+    "rooms": {
+        "list": {
+            "title": "الغرف والأجنحة",
+            "searchPlaceholder": "البحث عن الغرف...",
+            "addRoom": "إضافة غرفة",
+            "filterByType": "النوع",
+            "filterAll": "الكل",
+            "typeAccommodation": "إقامة",
+            "typeSession": "جلسة / قسم"
+        },
+        "form": {
+            "name": {
+                "label": "الاسم",
+                "placeholder": "مثال: جناح 101"
+            },
+            "type": {
+                "label": "نوع الغرفة",
+                "placeholder": "اختر النوع",
+                "accommodation": "إقامة (مبيت المريض)",
+                "session": "جلسة / قسم (علاج)"
+            },
+            "bedCount": {
+                "label": "عدد الأسرة",
+                "placeholder": "0",
+                "hint": "للإقامة فقط؛ استخدم 0 لغرف الجلسات."
+            },
+            "capacity": {
+                "label": "السعة (أشخاص)",
+                "placeholder": "مثال: 2"
+            },
+            "occupancyStatus": {
+                "label": "حالة الإشغال",
+                "placeholder": "اختر الحالة",
+                "vacant": "فارغة",
+                "occupied": "مشغولة",
+                "partial": "جزئي"
+            },
+            "notes": {
+                "label": "ملاحظات (اختياري)",
+                "placeholder": "مثال: الطابق، المعدات"
+            }
+        },
+        "add": {
+            "title": "إضافة غرفة"
+        },
+        "edit": {
+            "title": "تعديل الغرفة",
+            "notFound": "الغرفة غير موجودة",
+            "backToRooms": "العودة إلى الغرف"
+        },
+        "table": {
+            "name": "الاسم",
+            "type": "النوع",
+            "beds": "أسرة",
+            "capacity": "السعة",
+            "occupancy": "الإشغال",
+            "notes": "ملاحظات",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "nameRequired": "الاسم مطلوب",
+            "typeRequired": "نوع الغرفة مطلوب",
+            "bedCountMin": "عدد الأسرة يجب أن يكون 0 أو أكثر",
+            "capacityMin": "السعة يجب أن تكون 1 على الأقل"
+        }
+    },
+    "complaints": {
+        "list": {
+            "title": "الشكاوى",
+            "searchPlaceholder": "البحث في الشكاوى...",
+            "addComplaint": "إضافة شكوى",
+            "filterBySource": "المصدر",
+            "filterByStatus": "الحالة",
+            "filterAll": "الكل",
+            "sourcePatient": "مريض",
+            "sourceStaff": "موظف",
+            "sourceDoctor": "طبيب",
+            "statusOpen": "مفتوحة",
+            "statusInProgress": "قيد المعالجة",
+            "statusResolved": "تم الحل",
+            "statusClosed": "مغلقة"
+        },
+        "form": {
+            "source": {
+                "label": "الشكوى من",
+                "placeholder": "اختر المصدر"
+            },
+            "authorName": {
+                "label": "اسم مقدم الشكوى",
+                "placeholder": "مثال: أحمد م. أو فريق الاستقبال"
+            },
+            "subject": {
+                "label": "الموضوع",
+                "placeholder": "موضوع مختصر"
+            },
+            "description": {
+                "label": "الوصف",
+                "placeholder": "وصف كامل للشكوى"
+            },
+            "status": {
+                "label": "الحالة",
+                "placeholder": "اختر الحالة"
+            },
+            "priority": {
+                "label": "الأولوية (اختياري)",
+                "placeholder": "اختر الأولوية",
+                "low": "منخفضة",
+                "medium": "متوسطة",
+                "high": "عالية"
+            },
+            "response": {
+                "label": "الرد / الحل (اختياري)",
+                "placeholder": "رد الإدارة أو ملاحظة الحل"
+            }
+        },
+        "add": {
+            "title": "إضافة شكوى"
+        },
+        "edit": {
+            "title": "تعديل الشكوى",
+            "notFound": "الشكوى غير موجودة",
+            "backToComplaints": "العودة إلى الشكاوى"
+        },
+        "table": {
+            "source": "المصدر",
+            "author": "المقدم",
+            "subject": "الموضوع",
+            "status": "الحالة",
+            "priority": "الأولوية",
+            "actions": "الإجراءات",
+            "updateStatus": "تحديث الحالة"
+        },
+        "updateStatus": {
+            "title": "تحديث الحالة",
+            "description": "تغيير حالة هذه الشكوى.",
+            "save": "حفظ"
+        },
+        "errors": {
+            "sourceRequired": "المصدر مطلوب",
+            "authorNameRequired": "اسم المقدم مطلوب",
+            "subjectRequired": "الموضوع مطلوب",
+            "descriptionRequired": "الوصف مطلوب",
+            "statusRequired": "الحالة مطلوبة"
+        }
+    },
+    "patients": {
+        "list": {
+            "title": "المرضى",
+            "searchPlaceholder": "البحث عن المرضى...",
+            "addPatient": "إضافة مريض",
+            "filterByType": "النوع",
+            "filterByStatus": "الحالة",
+            "filterAll": "الكل",
+            "typeExternal": "خارجي",
+            "typeInternal": "داخلي",
+            "statusInTreatment": "قيد العلاج",
+            "statusCompleted": "منتهي"
+        },
+        "form": {
+            "type": {
+                "label": "نوع المريض",
+                "placeholder": "اختر النوع",
+                "external": "خارجي (مريض خارجي)",
+                "internal": "داخلي (مريض داخلي)"
+            },
+            "name": {
+                "label": "الاسم الكامل",
+                "placeholder": "مثال: أحمد حسن"
+            },
+            "age": {
+                "label": "العمر",
+                "placeholder": "مثال: 35"
+            },
+            "phone": {
+                "label": "الهاتف (واتساب)",
+                "placeholder": "+20 ..."
+            },
+            "referralSource": {
+                "label": "مصدر الإحالة",
+                "placeholder": "مثال: إحالة طبيب، ذاتي"
+            },
+            "firstAssessmentAt": {
+                "label": "تاريخ/وقت أول تقييم",
+                "placeholder": "اختر التاريخ"
+            },
+            "companionPhone": {
+                "label": "هاتف المرافق",
+                "placeholder": "اختياري"
+            },
+            "balance": {
+                "label": "الرصيد",
+                "placeholder": "0 (يمكن أن يكون سالباً)"
+            },
+            "status": {
+                "label": "الحالة",
+                "placeholder": "اختر الحالة",
+                "in_treatment": "قيد العلاج",
+                "completed": "العلاج منتهي"
+            }
+        },
+        "add": {
+            "title": "إضافة مريض"
+        },
+        "edit": {
+            "title": "تعديل المريض",
+            "notFound": "المريض غير موجود",
+            "backToPatients": "العودة إلى المرضى"
+        },
+        "table": {
+            "name": "الاسم",
+            "type": "النوع",
+            "age": "العمر",
+            "phone": "الهاتف",
+            "balance": "الرصيد",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "nameRequired": "الاسم مطلوب",
+            "ageRequired": "العمر مطلوب",
+            "ageMin": "العمر يجب أن يكون 1 على الأقل",
+            "phoneRequired": "الهاتف مطلوب",
+            "statusRequired": "الحالة مطلوبة"
+        }
+    },
+    "reEvaluation": {
+        "list": {
+            "title": "مواعيد إعادة التقييم",
+            "searchPlaceholder": "بحث...",
+            "addAppointment": "إضافة موعد",
+            "filterByType": "نوع المريض",
+            "filterByStatus": "الحالة",
+            "filterAll": "الكل",
+            "typeInternal": "داخلي",
+            "typeExternal": "خارجي",
+            "statusScheduled": "مجدول",
+            "statusCompleted": "منتهي",
+            "statusCancelled": "ملغى"
+        },
+        "form": {
+            "patient": {
+                "label": "المريض",
+                "placeholder": "اختر المريض"
+            },
+            "patientType": {
+                "label": "نوع المريض",
+                "placeholder": "اختر النوع",
+                "internal": "داخلي",
+                "external": "خارجي"
+            },
+            "reEvaluationAt": {
+                "label": "تاريخ ووقت إعادة التقييم",
+                "placeholder": "اختر التاريخ"
+            },
+            "status": {
+                "label": "الحالة",
+                "placeholder": "اختر الحالة",
+                "scheduled": "مجدول",
+                "completed": "منتهي",
+                "cancelled": "ملغى"
+            },
+            "notes": {
+                "label": "ملاحظات (اختياري)",
+                "placeholder": "مثال: أول إعادة فحص"
+            }
+        },
+        "add": {
+            "title": "إضافة موعد إعادة تقييم"
+        },
+        "edit": {
+            "title": "تعديل موعد إعادة التقييم",
+            "notFound": "الموعد غير موجود",
+            "backToList": "العودة للقائمة"
+        },
+        "table": {
+            "patient": "المريض",
+            "patientType": "النوع",
+            "reEvaluationAt": "تاريخ إعادة التقييم",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "patientRequired": "المريض مطلوب",
+            "patientTypeRequired": "نوع المريض مطلوب",
+            "reEvaluationAtRequired": "تاريخ إعادة التقييم مطلوب",
+            "statusRequired": "الحالة مطلوبة"
+        }
+    },
+    "dailyRevenue": {
+        "list": {
+            "title": "الإيرادات اليومية",
+            "searchPlaceholder": "بحث...",
+            "addEntry": "إضافة حركة",
+            "filterByType": "النوع",
+            "filterAll": "الكل",
+            "typeIncome": "إيراد",
+            "typeWithdrawal": "سحب",
+            "paymentCash": "نقدي",
+            "paymentCard": "بطاقة",
+            "paymentTransfer": "تحويل",
+            "paymentOther": "أخرى"
+        },
+        "form": {
+            "type": {
+                "label": "نوع الحركة",
+                "placeholder": "اختر النوع",
+                "income": "إيراد (رسوم جلسة)",
+                "withdrawal": "سحب"
+            },
+            "patient": {
+                "label": "المريض",
+                "placeholder": "اختر المريض"
+            },
+            "amount": {
+                "label": "المبلغ",
+                "placeholder": "0"
+            },
+            "paymentMethod": {
+                "label": "طريقة الدفع",
+                "placeholder": "اختر الطريقة",
+                "cash": "نقدي",
+                "card": "بطاقة",
+                "transfer": "تحويل",
+                "other": "أخرى"
+            },
+            "reason": {
+                "label": "السبب (للسحب)",
+                "placeholder": "مثال: استرداد"
+            }
+        },
+        "add": {
+            "title": "إضافة إيراد / سحب"
+        },
+        "table": {
+            "type": "النوع",
+            "patient": "المريض",
+            "amount": "المبلغ",
+            "paymentMethod": "طريقة الدفع",
+            "balanceAfter": "الرصيد بعد",
+            "reason": "السبب",
+            "date": "التاريخ"
+        },
+        "errors": {
+            "typeRequired": "نوع الحركة مطلوب",
+            "patientRequired": "المريض مطلوب",
+            "amountRequired": "المبلغ مطلوب",
+            "amountMin": "المبلغ يجب أن يكون أكبر من 0",
+            "paymentMethodRequired": "طريقة الدفع مطلوبة"
+        }
+    },
+    "receipts": {
+        "list": {
+            "title": "الإيصالات",
+            "searchPlaceholder": "البحث في الإيصالات...",
+            "issueReceipt": "إصدار إيصال"
+        },
+        "form": {
+            "name": {
+                "label": "الاسم",
+                "placeholder": "اسم المستلم أو المريض"
+            },
+            "amount": {
+                "label": "المبلغ (أرقام)",
+                "placeholder": "0"
+            },
+            "amountInLetters": {
+                "label": "المبلغ كتابة",
+                "placeholder": "مثال: خمسمائة فقط"
+            },
+            "numberOfSessions": {
+                "label": "عدد الجلسات",
+                "placeholder": "0"
+            }
+        },
+        "add": {
+            "title": "إصدار إيصال"
+        },
+        "table": {
+            "name": "الاسم",
+            "amount": "المبلغ",
+            "amountInLetters": "المبلغ كتابة",
+            "numberOfSessions": "الجلسات",
+            "date": "التاريخ"
+        },
+        "errors": {
+            "nameRequired": "الاسم مطلوب",
+            "amountRequired": "المبلغ مطلوب",
+            "amountMin": "المبلغ يجب أن يكون 0 أو أكثر",
+            "amountInLettersRequired": "المبلغ كتابة مطلوب",
+            "numberOfSessionsRequired": "عدد الجلسات مطلوب",
+            "numberOfSessionsMin": "عدد الجلسات يجب أن يكون 0 أو أكثر"
+        }
+    },
+    "custody": {
+        "list": {
+            "title": "جدول العهدة",
+            "searchPlaceholder": "بحث...",
+            "addEntry": "إضافة حركة",
+            "filterByType": "النوع",
+            "filterAll": "الكل",
+            "typeDeposit": "إيداع",
+            "typeWithdrawal": "سحب",
+            "dailyTotals": "الإجماليات اليومية",
+            "depositsTotal": "إجمالي الإيداعات",
+            "withdrawalsTotal": "إجمالي السحوبات",
+            "netTotal": "الصافي"
+        },
+        "form": {
+            "type": {
+                "label": "النوع",
+                "placeholder": "اختر النوع",
+                "deposit": "إيداع",
+                "withdrawal": "سحب"
+            },
+            "amount": {
+                "label": "المبلغ",
+                "placeholder": "0"
+            },
+            "purpose": {
+                "label": "الغرض",
+                "placeholder": "مثال: رسوم الجلسات اليومية"
+            },
+            "recipient": {
+                "label": "المستلم (للسحب)",
+                "placeholder": "مثال: اسم المورد"
+            }
+        },
+        "add": {
+            "title": "إضافة إيداع / سحب"
+        },
+        "table": {
+            "type": "النوع",
+            "amount": "المبلغ",
+            "purpose": "الغرض",
+            "recipient": "المستلم",
+            "date": "التاريخ"
+        },
+        "errors": {
+            "typeRequired": "النوع مطلوب",
+            "amountRequired": "المبلغ مطلوب",
+            "amountMin": "المبلغ يجب أن يكون أكبر من 0",
+            "purposeRequired": "الغرض مطلوب"
+        }
+    },
+    "patientBalance": {
+        "title": "رصيد المريض والسجل",
+        "selectPatient": "اختر المريض",
+        "selectPatientPlaceholder": "اختر مريضاً",
+        "currentBalance": "الرصيد الحالي",
+        "historyTitle": "سجل الإيداعات والسحوبات",
+        "noPatientSelected": "اختر مريضاً لعرض الرصيد والسجل",
+        "table": {
+            "date": "التاريخ",
+            "type": "النوع",
+            "amount": "المبلغ",
+            "paymentMethod": "طريقة الدفع",
+            "balanceAfter": "الرصيد بعد",
+            "reason": "السبب"
+        },
+        "typeIncome": "إيراد",
+        "typeWithdrawal": "سحب"
+    },
+    "inventory": {
+        "list": {
+            "title": "مستودع المركز",
+            "searchPlaceholder": "البحث في المواد...",
+            "addItem": "إضافة مادة",
+            "quickActions": "إجراءات سريعة",
+            "receiveStock": "استلام مخزون",
+            "issueItems": "صرف مواد",
+            "adjustQuantity": "تعديل الكمية",
+            "recentMovements": "آخر الحركات",
+            "totalItems": "إجمالي المواد",
+            "lowStockAlerts": "مخزون منخفض",
+            "filterByCategory": "الفئة",
+            "filterAll": "الكل",
+            "statusInStock": "متوفر",
+            "statusLowStock": "مخزون منخفض"
+        },
+        "form": {
+            "name": {
+                "label": "اسم المادة",
+                "placeholder": "مثال: ضمادات (علبة)"
+            },
+            "code": {
+                "label": "الرمز / SKU",
+                "placeholder": "مثال: BAND-001"
+            },
+            "category": {
+                "label": "الفئة (اختياري)",
+                "placeholder": "مثال: طبي، مستلزمات"
+            },
+            "quantity": {
+                "label": "الكمية",
+                "placeholder": "0"
+            },
+            "unit": {
+                "label": "الوحدة",
+                "placeholder": "مثال: قطعة، علبة، كغ"
+            },
+            "minQuantity": {
+                "label": "الحد الأدنى (تنبيه انخفاض المخزون)",
+                "placeholder": "0"
+            }
+        },
+        "add": {
+            "title": "إضافة مادة للمخزون"
+        },
+        "edit": {
+            "title": "تعديل مادة المخزون",
+            "notFound": "المادة غير موجودة",
+            "backToList": "العودة للمخزون"
+        },
+        "table": {
+            "name": "الاسم",
+            "code": "الرمز",
+            "category": "الفئة",
+            "quantity": "الكمية",
+            "unit": "الوحدة",
+            "minQuantity": "الحد الأدنى",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        },
+        "errors": {
+            "nameRequired": "الاسم مطلوب",
+            "codeRequired": "الرمز مطلوب",
+            "quantityRequired": "الكمية مطلوبة",
+            "quantityMin": "الكمية يجب أن تكون 0 أو أكثر",
+            "unitRequired": "الوحدة مطلوبة",
+            "minQuantityMin": "الحد الأدنى يجب أن يكون 0 أو أكثر"
+        },
+        "movement": {
+            "titleReceive": "استلام مخزون",
+            "titleIssue": "صرف مواد",
+            "titleAdjust": "تعديل الكمية",
+            "item": "المادة",
+            "quantity": "الكمية",
+            "takenBy": "صرف إلى / استلمه",
+            "takenByPlaceholder": "مثال: الاستقبال - سارة، الممرض - أحمد",
+            "reason": "السبب (اختياري)",
+            "reasonPlaceholder": "مثال: توريد جديد، استهلاك يومي",
+            "typeIn": "استلام",
+            "typeOut": "صرف",
+            "typeAdjustment": "تعديل",
+            "quantityChangeError": "أدخل تغييراً غير صفري (استخدم السالب للتقليل)",
+            "quantityExceedsAvailable": "الكمية تتجاوز المخزون المتاح",
+            "resultingQuantityNegative": "الرصيد الناتج لا يمكن أن يكون سالباً"
+        },
+        "movementsTable": {
+            "date": "التاريخ",
+            "item": "المادة",
+            "type": "النوع",
+            "quantity": "الكمية",
+            "takenBy": "بواسطة",
+            "reason": "السبب",
+            "balanceAfter": "الرصيد بعد"
+        }
+    },
+    "doctorShifts": {
+        "list": {
+            "title": "شيفتات الأطباء (غير الموظفين)",
+            "subtitle": "عرض الشيفتات والمبالغ للحسابات. أطباء غير موظفين فقط.",
+            "searchPlaceholder": "بحث بالطبيب أو الملاحظات...",
+            "dateFrom": "من تاريخ",
+            "dateTo": "إلى تاريخ",
+            "grandTotal": "المجموع الكلي"
+        },
+        "table": {
+            "date": "التاريخ",
+            "doctor": "الطبيب",
+            "shiftCount": "عدد الشيفتات",
+            "valuePerShift": "القيمة للشيفت",
+            "total": "الإجمالي",
+            "notes": "ملاحظات"
+        }
+    },
+    "sidebar": {
+        "dashboard": "لوحة التحكم",
+        "dashboards": "لوحات المعلومات",
+        "dashboard1": "لوحة 1",
+        "dashboard2": "لوحة 2",
+        "dashboard3": "لوحة 3",
+        "landingpage": "الصفحة المقصودة",
+        "frontendPages": "الصفحات الأمامية",
+        "homepage": "الرئيسية",
+        "aboutUs": "من نحن",
+        "blog": "المدونة",
+        "blogDetails": "تفاصيل المدونة",
+        "contactUs": "اتصل بنا",
+        "portfolio": "الأعمال",
+        "pricing": "التسعير",
+        "nfAdmin": "إدارة NF",
+        "reception": "الاستقبال",
+        "administration": "الإدارة",
+        "patients": "المرضى",
+        "reEvaluationAppointments": "مواعيد إعادة التقييم",
+        "dailyRevenues": "الإيرادات اليومية",
+        "receipts": "الإيصالات",
+        "custody": "جدول العهدة",
+        "patientBalance": "رصيد المريض والسجل",
+        "inventory": "مستودع المركز",
+        "doctorShifts": "شيفتات الأطباء",
+        "users": "المستخدمون",
+        "roles": "الأدوار",
+        "roomsAndSuites": "الغرف والأجنحة",
+        "complaints": "الشكاوى",
+        "apps": "التطبيقات",
+        "ai": "الذكاء الاصطناعي",
+        "chat": "الدردشة",
+        "image": "الصورة",
+        "contacts": "جهات الاتصال",
+        "ecommerce": "التجارة الإلكترونية",
+        "shop": "المتجر",
+        "details": "التفاصيل",
+        "list": "القائمة",
+        "checkout": "الدفع",
+        "addProduct": "إضافة منتج",
+        "editProduct": "تعديل المنتج",
+        "blogs": "المدونات",
+        "blogPost": "مقال المدونة",
+        "blogDetail": "تفاصيل المدونة",
+        "chats": "الدردشات",
+        "userProfile": "ملف المستخدم",
+        "profile": "الملف",
+        "followers": "المتابعون",
+        "friends": "الأصدقاء",
+        "gallery": "المعرض",
+        "invoice": "الفاتورة",
+        "create": "إنشاء",
+        "edit": "تعديل",
+        "notes": "الملاحظات",
+        "calendar": "التقويم",
+        "email": "البريد",
+        "tickets": "التذاكر",
+        "kanban": "كانبان",
+        "pages": "الصفحات",
+        "accountSetting": "إعدادات الحساب",
+        "faq": "الأسئلة الشائعة",
+        "rollBaseAccess": "الوصول",
+        "integrations": "التكاملات",
+        "apiKeys": "مفاتيح API",
+        "widgets": "الحاجيات",
+        "cards": "البطاقات",
+        "banners": "اللافتات",
+        "charts": "الرسوم البيانية",
+        "icons": "الأيقونات",
+        "iconifyIcons": "أيقونات Iconify",
+        "tables": "الجداول",
+        "reactTables": "جداول React",
+        "basic": "أساسي",
+        "dense": "كثيف",
+        "sorting": "الفرز",
+        "filtering": "التصفية",
+        "pagination": "ترقيم الصفحات",
+        "rowSelection": "اختيار الصف",
+        "columnVisibility": "إظهار الأعمدة",
+        "editable": "قابل للتعديل",
+        "sticky": "ثابت",
+        "dragDrop": "سحب وإفلات",
+        "empty": "فارغ",
+        "expanding": "توسيع",
+        "shadcnTable": "جدول Shadcn",
+        "stripedRowTable": "جدول مخطط",
+        "hoverTable": "جدول التحويم",
+        "checkboxTable": "جدول الاختيار",
+        "apexCharts": "رسوم Apex",
+        "lineChart": "رسم خطي",
+        "areaChart": "رسم منطقة",
+        "gradientChart": "رسم تدرج",
+        "candlestick": "شمعدان",
+        "column": "عمود",
+        "doughnutPie": "دونات وفطيرة",
+        "radialbarRadar": "شعاعي ورادار",
+        "shadcnCharts": "رسوم Shadcn",
+        "radarChart": "رسم رادار",
+        "barChart": "رسم أعمدة",
+        "forms": "النماذج",
+        "formsElements": "عناصر النماذج",
+        "formsLayouts": "تخطيطات النماذج",
+        "formsHorizontal": "نموذج أفقي",
+        "formsVertical": "نموذج عمودي",
+        "formValidation": "التحقق من النموذج",
+        "formExamples": "أمثلة النماذج",
+        "repeaterForm": "نموذج مكرر",
+        "formWizard": "معالج النموذج",
+        "formAddons": "إضافات النموذج",
+        "select2": "Select2",
+        "autocomplete": "الإكمال التلقائي",
+        "dropzone": "منطقة الإفلات",
+        "shadcnFormUi": "واجهة Shadcn",
+        "button": "زر",
+        "input": "إدخال",
+        "select": "اختيار",
+        "checkbox": "خانة اختيار",
+        "radio": "راديو",
+        "combobox": "قائمة مشتركة",
+        "command": "أمر",
+        "shadcnUi": "واجهة Shadcn",
+        "badge": "شارة",
+        "dropdowns": "قوائم منسدلة",
+        "dialogs": "حوارات",
+        "alert": "تنبيه",
+        "breadcrumbs": "مسار التنقل",
+        "carousel": "دائري",
+        "card": "بطاقة",
+        "datepicker": "منتقي التاريخ",
+        "collapsible": "قابل للطي",
+        "skeleton": "هيكل",
+        "avatar": "صورة رمزية",
+        "tooltip": "تلميح",
+        "accordion": "أكورديون",
+        "tab": "تبويب",
+        "progressbar": "شريط التقدم",
+        "drawer": "درج",
+        "headless": "Headless",
+        "headlessUiElements": "عناصر Headless",
+        "dropdown": "قائمة منسدلة",
+        "disclosure": "إفصاح",
+        "dialog": "حوار",
+        "popover": "نافذة منبثقة",
+        "tabs": "تبويبات",
+        "transition": "انتقال",
+        "headlessFormElements": "نماذج Headless",
+        "buttons": "أزرار",
+        "fieldset": "مجموعة حقول",
+        "listbox": "صندوق قائمة",
+        "radioGroup": "مجموعة راديو",
+        "switch": "مفتاح",
+        "textarea": "منطقة نص",
+        "auth": "المصادقة",
+        "error": "خطأ",
+        "sideLogin": "تسجيل جانبي",
+        "boxedLogin": "تسجيل في صندوق",
+        "sideRegister": "تسجيل جانبي",
+        "boxedRegister": "تسجيل في صندوق",
+        "sideForgotPwd": "نسيت كلمة المرور",
+        "boxedForgotPwd": "نسيت في صندوق",
+        "sideTwoSteps": "خطوتان جانبيتان",
+        "boxedTwoSteps": "خطوتان في صندوق",
+        "maintenance": "صيانة",
+        "menu": "القائمة",
+        "multiLevel": "متعدد المستويات",
+        "menuLevel": "مستوى القائمة",
+        "level1": "المستوى 1",
+        "level11": "المستوى 1.1",
+        "level2": "المستوى 2",
+        "level21": "المستوى 2.1",
+        "level3": "المستوى 3",
+        "level31": "المستوى 3.1",
+        "moreOptions": "المزيد",
+        "applications": "التطبيقات",
+        "formOptions": "خيارات النموذج",
+        "tableVariations": "أنواع الجداول",
+        "chartsSelection": "اختيار الرسوم",
+        "widget": "الأداة",
+        "authPages": "صفحات المصادقة",
+        "docsAndOthers": "التوثيق وغيرها",
+        "new": "جديد"
+    }
+  }
+  

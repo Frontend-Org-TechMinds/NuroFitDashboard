@@ -1,0 +1,67 @@
+---
+description: NF Dashboard implementation guide – CRUD, forms, tables, i18n, routing, API patterns
+alwaysApply: true
+---
+
+# NF Dashboard – Agent Implementation Guide
+
+**Full source**: `projectGuideFiles/Agent_guide.md`. Follow it when adding or modifying features.
+
+## 1. Tech Stack
+
+- React + TypeScript + Vite, React Router v7, React Context API
+- Tailwind (grid: `grid grid-cols-12 gap-7`), Shadcn + Radix, `@iconify/react`
+- React Hook Form + Zod + `@hookform/resolvers/zod`
+- TanStack React Table (sorting, filtering, pagination)
+- SWR for fetching, i18next (EN + AR) – **no hard-coded UI text**
+
+## 2. Folder Structure
+
+| Purpose | Path |
+|--------|------|
+| Views | `src/views/<entity>/` → List.tsx, Create.tsx, Edit.tsx |
+| Components | `src/components/<entity>/` → EntityForm, EntityTable, EntityFilters |
+| Context | `src/context/<Domain>Context/<Entity>Context.tsx` |
+| Types | `src/types/<entity>.ts` |
+
+## 3. CRUD Blueprint per Entity
+
+1. Types → Context (SWR: items, loading, error, addX, updateX, deleteX, refetch)
+2. Views: List, Create, Edit
+3. Form (React Hook Form + Zod), Table (TanStack), Filters
+4. Routes in `src/routes/Router.tsx` (Loadable + lazy)
+5. Menus: `Sidebaritems.ts`, `MenuData.ts`
+6. i18n: add keys to `en` and `ar`, use `useTranslation` everywhere
+
+## 4. Forms
+
+- Use `Form`, `FormField`, `FormItem`, `FormControl`, `FormMessage` from `src/components/ui/form`
+- Zod schema with i18n error messages via `t('...')`
+- Numbers: `value={field.value ?? ''}`, `onChange` → `+event.target.value`
+- Arrays: `useFieldArray`, don’t delete last required item
+- Dates: Popover + Calendar, `format` from date-fns
+
+## 5. Tables
+
+- TanStack Table: `useReactTable`, `getCoreRowModel`, `getFilteredRowModel`, `getSortedRowModel`, `getPaginationRowModel`
+- List page: `EntityProvider` + `BreadcrumbComp` + `CardBox`/`TitleIconCard`
+- Delete: use shared `useConfirmDelete` or `ConfirmDelete`, never `window.confirm`
+
+## 6. API & Context
+
+- Fetchers: `getFetcher`, `postFetcher`, `putFetcher`, `deleteFetcher` (or domain-specific)
+- Base URL: `import.meta.env.VITE_API_URL`
+- Context: `useSWR` → items/loading/error, expose add/update/delete/refetch
+
+## 7. i18n
+
+- Keys: `patients:list.title`, `patients:form.fullName.label`, `common:actions.add`
+- Files: `src/utils/languages/en/*.json`, `ar/*.json`
+
+## 8. Design Rules
+
+- Permission-based: every screen/action checkable by role
+- Future `branchId` for multi-branch
+- Business rules from `PROJECT_CONTENT_GUIDE.md`
+- Dark mode: `bg-white dark:bg-darkgray`, `text-bodytext dark:text-white`
+- Icons: `<Icon icon="solar:user-line-duotone" />`

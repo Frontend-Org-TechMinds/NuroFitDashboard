@@ -1,0 +1,1031 @@
+{
+    "eCommerce": "eCommerce",
+    "Analytics": "Analytics",
+    "CRM": "CRM",
+    "Blogs": "Blogs",
+    "Posts": "Posts",
+    "Detail": "Detail",
+    "Details One": "Details One",
+    "Details Two": "Details Two",
+    "Profile One": "Profile One",
+    "Profile Two": "Profile Two",
+    "Shop One": "Shop One",
+    "Shop Two": "Shop Two",
+    "Ecommerce": "ECommerce",
+    "Invoice":"Invoice",
+    "Shop":"Shop",
+    "List": "List",
+    "Checkout": "Checkout",
+    "Chats": "Chats",
+    "User Profile": "Users Profile",
+    "Followers": "Followers",
+    "Friends": "Friends",
+    "Gallery": "Gallery",
+    "Email": "Email",
+    "Pricing": "Pricing",
+    "Account Setting": "Account Setting",
+    "FAQ": "FAQ",
+    "Widget": "Widget",
+    "Landing Page": "Landing Page",
+    "Form Elements": "Form Elements",
+    "Autocomplete": "Autocomplete",
+    "Combobox": "Combobox",
+    "Button": "Button",
+    "Checkbox": "Checkbox",
+    "Custom Inputs": "Custom Inputs",
+    "File Inputs": "File Inputs",
+    "Radio": "Radio",
+    "Date Time": "Date Time",
+    "Select": "Select",
+    "Slider": "Slider",
+    "Switch": "Switch",
+    "Form Layout": "Form Layout",
+    "Form Horizontal": "Form Horizontal",
+    "Form Vertical": "Form Vertical",
+    "Form Custom": "Form Custom",
+    "Form Validation": "Form Validation",
+    "Form Input": "Form Input",
+    "Editor": "Editor",
+    "Basic Table": "Basic Table",
+    "Dark Table": "Dark Table",
+    "Density Table": "Density Table",
+    "Fixed Header Table": "Fixed Header Table",
+    "Height Table": "Height Table",
+    "Ui Elements": "Ui Elements",
+    "Alert": "Alert",
+    "Accordion": "Accordion",
+    "Avatar": "Avatar",
+    "Chip": "Chip",
+    "Dialog": "Dialog",
+    "Menus": "Menus",
+    "Rating": "Rating",
+    "Tabs": "Tabs",
+    "Tooltip": "Tooltip",
+    "Typography": "Typography",
+    "Line": "Line",
+    "Gredient": "Gredient",
+    "Area": "Area",
+    "Candlestick": "Candlestick",
+    "Column": "Column",
+    "Doughnut & Pie": "Doughnut & Pie",
+    "Radialbar & Radar": "Radialbar & Radar",
+    "Login": "Login",
+    "Side Login": "Side Login",
+    "Boxed Login": "Boxed Login",
+    "Register": "Register",
+    "Side Register": "Side Register",
+    "Boxed Register": "Boxed Register",
+    "Forgot Password": "Forgot Password",
+    "Side Forgot Password": "Side Forgot Password",
+    "Boxed Forgot Password": "Boxed Forgot Password",
+    "Two Steps": "Two Steps",
+    "Side Two Steps": "Side Two Steps",
+    "Boxed Two Steps": "Boxed Two Steps",
+    "Error": "Error",
+    "Maintenance": "Maintenance",
+    "Menu Level": "Menu level",
+    "Level 1": "Level 1",
+    "Level 2": "Level 2",
+    "Level 3": "Level 3",
+    "Disabled": "Disabled",
+    "Sub Caption": "Sub Caption",
+    "Outlined": "Outlined",
+    "External Link": "External Link",
+    "Editable Table":"Editable Table",
+    "Cards":"Cards",
+    "Banners":"Banners",
+    "Charts":"Charts",
+    "matdash":"matdash",
+    "Tabler":"Tabler",
+    "Dashboard":"Dashboard",
+    "Apps":"Apps",
+    "Pages":"Pages",
+    "Forms":"Forms",
+    "Tables":"Tables",
+    "Icons":"Icons",
+    "Teachers":"Teachers",
+    "All Teachers":"All Teachers",
+    "Teachers Details":"Teachers Details",
+    "Exam":"Exam",
+    "Exam Schedule":"Exam Schedule",
+    "Exam Result": "Exam Result",
+    "Exam Result Details": "Exam Result Details",
+    "Students":"Students",
+    "All Students":"All Students",
+    "Students Details":"Students Details",
+    "Classes":"Classes",
+    "Attendance":"Attendance",
+    "Apex Charts": "Apex Charts",
+    "More Options":"More Options",
+    "Applications":"Applications",
+    "Form Options":"Form Options",
+    "Table Variations":"Table Variations",
+    "Charts Selection":"Charts Selection",
+    "kanban":"kanban",
+    "Header Table":"Header Table",
+    "Selection Table":"Selection Table",
+    "Sorting Table":"Sorting Table",
+    "Pagination Table":"Pagination Table",
+    "Filtering Table":"Filtering Table",
+    "Grouping Table":"Grouping Table",
+    "Table Slots":"Table Slots",
+    "common": {
+        "actions": {
+            "add": "Add",
+            "edit": "Edit",
+            "delete": "Delete",
+            "cancel": "Cancel",
+            "save": "Save",
+            "saving": "Saving...",
+            "clear": "Clear",
+            "search": "Search",
+            "processing": "Processing...",
+            "block": "Block",
+            "unblock": "Unblock"
+        },
+        "confirmDelete": {
+            "title": "Confirm Deletion",
+            "message": "Are you sure you want to delete this item? This action cannot be undone."
+        },
+        "table": {
+            "loading": "Loading...",
+            "noData": "No data found",
+            "rows": "Rows",
+            "page": "Page",
+            "of": "of",
+            "goToPage": "Go to page",
+            "selected": "selected"
+        }
+    },
+    "roles": {
+        "list": {
+            "title": "Roles",
+            "searchPlaceholder": "Search roles...",
+            "addRole": "Add Role"
+        },
+        "form": {
+            "name": {
+                "label": "Role name",
+                "placeholder": "e.g. reception"
+            },
+            "id": {
+                "label": "Role ID (unique key)",
+                "placeholder": "e.g. custom_role"
+            },
+            "description": {
+                "label": "Description (optional)",
+                "placeholder": "Short description"
+            },
+            "permissions": {
+                "title": "Permissions",
+                "description": "Toggle module headers to select all View / Add / Edit / Delete for that section.",
+                "selected": "selected",
+                "clearAll": "Clear all",
+                "selectAll": "Select all"
+            }
+        },
+        "add": {
+            "title": "Add Role"
+        },
+        "edit": {
+            "title": "Edit Role",
+            "notFound": "Role not found",
+            "notFoundMessage": "Role with id \"{id}\" was not found.",
+            "backToRoles": "Back to Roles"
+        },
+        "table": {
+            "name": "Name",
+            "description": "Description",
+            "permissions": "Permissions",
+            "actions": "Actions"
+        },
+        "errors": {
+            "nameRequired": "Role name is required",
+            "idRequired": "Role ID is required",
+            "idExists": "Role ID already exists"
+        }
+    },
+    "users": {
+        "list": {
+            "title": "Users",
+            "searchPlaceholder": "Search users (name, email, role)...",
+            "addUser": "Add User"
+        },
+        "form": {
+            "displayName": {
+                "label": "Display name",
+                "placeholder": "e.g. NF Admin"
+            },
+            "email": {
+                "label": "Email",
+                "placeholder": "e.g. admin@nf.local"
+            },
+            "phoneNumber": {
+                "label": "Phone (optional)",
+                "placeholder": "+20 ..."
+            },
+            "password": {
+                "label": "Password",
+                "placeholder": "Set initial password",
+                "placeholderEdit": "Leave empty to keep current",
+                "keepCurrent": "(leave empty to keep current)"
+            },
+            "role": {
+                "label": "Role",
+                "placeholder": "Select role"
+            },
+            "status": {
+                "label": "Status",
+                "placeholder": "Select status",
+                "active": "Active",
+                "blocked": "Blocked"
+            }
+        },
+        "add": {
+            "title": "Add User"
+        },
+        "edit": {
+            "title": "Edit User",
+            "notFound": "User not found",
+            "notFoundMessage": "User with id \"{id}\" was not found.",
+            "backToUsers": "Back to Users"
+        },
+        "table": {
+            "name": "Name",
+            "email": "Email",
+            "role": "Role",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "errors": {
+            "displayNameRequired": "Display name is required",
+            "emailRequired": "Email is required",
+            "emailInvalid": "Invalid email address",
+            "emailExists": "Email already exists",
+            "roleRequired": "Role is required",
+            "passwordRequired": "Password is required"
+        }
+    },
+    "admin": "Admin",
+    "reception": "Reception",
+    "home": "Home",
+    "rooms": {
+        "list": {
+            "title": "Rooms & Suites",
+            "searchPlaceholder": "Search rooms...",
+            "addRoom": "Add Room",
+            "filterByType": "Type",
+            "filterAll": "All",
+            "typeAccommodation": "Accommodation",
+            "typeSession": "Session / Partition"
+        },
+        "form": {
+            "name": {
+                "label": "Name",
+                "placeholder": "e.g. Suite 101"
+            },
+            "type": {
+                "label": "Room type",
+                "placeholder": "Select type",
+                "accommodation": "Accommodation (patient stay)",
+                "session": "Session / Partition (treatment)"
+            },
+            "bedCount": {
+                "label": "Number of beds",
+                "placeholder": "0",
+                "hint": "For accommodation only; use 0 for session rooms."
+            },
+            "capacity": {
+                "label": "Capacity (people)",
+                "placeholder": "e.g. 2"
+            },
+            "occupancyStatus": {
+                "label": "Occupancy status",
+                "placeholder": "Select status",
+                "vacant": "Vacant",
+                "occupied": "Occupied",
+                "partial": "Partial"
+            },
+            "notes": {
+                "label": "Notes (optional)",
+                "placeholder": "e.g. floor, equipment"
+            }
+        },
+        "add": {
+            "title": "Add Room"
+        },
+        "edit": {
+            "title": "Edit Room",
+            "notFound": "Room not found",
+            "backToRooms": "Back to Rooms"
+        },
+        "table": {
+            "name": "Name",
+            "type": "Type",
+            "beds": "Beds",
+            "capacity": "Capacity",
+            "occupancy": "Occupancy",
+            "notes": "Notes",
+            "actions": "Actions"
+        },
+        "errors": {
+            "nameRequired": "Name is required",
+            "typeRequired": "Room type is required",
+            "bedCountMin": "Number of beds must be 0 or more",
+            "capacityMin": "Capacity must be at least 1"
+        }
+    },
+    "complaints": {
+        "list": {
+            "title": "Complaints",
+            "searchPlaceholder": "Search complaints...",
+            "addComplaint": "Add Complaint",
+            "filterBySource": "Source",
+            "filterByStatus": "Status",
+            "filterAll": "All",
+            "sourcePatient": "Patient",
+            "sourceStaff": "Staff",
+            "sourceDoctor": "Doctor",
+            "statusOpen": "Open",
+            "statusInProgress": "In Progress",
+            "statusResolved": "Resolved",
+            "statusClosed": "Closed"
+        },
+        "form": {
+            "source": {
+                "label": "Complaint from",
+                "placeholder": "Select source"
+            },
+            "authorName": {
+                "label": "Author / Submitter name",
+                "placeholder": "e.g. Ahmed M. or Reception Team"
+            },
+            "subject": {
+                "label": "Subject",
+                "placeholder": "Brief subject"
+            },
+            "description": {
+                "label": "Description",
+                "placeholder": "Full description of the complaint"
+            },
+            "status": {
+                "label": "Status",
+                "placeholder": "Select status"
+            },
+            "priority": {
+                "label": "Priority (optional)",
+                "placeholder": "Select priority",
+                "low": "Low",
+                "medium": "Medium",
+                "high": "High"
+            },
+            "response": {
+                "label": "Response / Resolution (optional)",
+                "placeholder": "Management response or resolution note"
+            }
+        },
+        "add": {
+            "title": "Add Complaint"
+        },
+        "edit": {
+            "title": "Edit Complaint",
+            "notFound": "Complaint not found",
+            "backToComplaints": "Back to Complaints"
+        },
+        "table": {
+            "source": "Source",
+            "author": "Author",
+            "subject": "Subject",
+            "status": "Status",
+            "priority": "Priority",
+            "actions": "Actions",
+            "updateStatus": "Update status"
+        },
+        "updateStatus": {
+            "title": "Update status",
+            "description": "Change the status of this complaint.",
+            "save": "Save"
+        },
+        "errors": {
+            "sourceRequired": "Source is required",
+            "authorNameRequired": "Author name is required",
+            "subjectRequired": "Subject is required",
+            "descriptionRequired": "Description is required",
+            "statusRequired": "Status is required"
+        }
+    },
+    "patients": {
+        "list": {
+            "title": "Patients",
+            "searchPlaceholder": "Search patients...",
+            "addPatient": "Add Patient",
+            "filterByType": "Type",
+            "filterByStatus": "Status",
+            "filterAll": "All",
+            "typeExternal": "External",
+            "typeInternal": "Internal",
+            "statusInTreatment": "In treatment",
+            "statusCompleted": "Completed"
+        },
+        "form": {
+            "type": {
+                "label": "Patient type",
+                "placeholder": "Select type",
+                "external": "External (outpatient)",
+                "internal": "Internal (inpatient)"
+            },
+            "name": {
+                "label": "Full name",
+                "placeholder": "e.g. Ahmed Hassan"
+            },
+            "age": {
+                "label": "Age",
+                "placeholder": "e.g. 35"
+            },
+            "phone": {
+                "label": "Phone (WhatsApp)",
+                "placeholder": "+20 ..."
+            },
+            "referralSource": {
+                "label": "Referral source",
+                "placeholder": "e.g. Doctor referral, Self"
+            },
+            "firstAssessmentAt": {
+                "label": "First assessment date/time",
+                "placeholder": "Select date"
+            },
+            "companionPhone": {
+                "label": "Companion phone",
+                "placeholder": "Optional"
+            },
+            "balance": {
+                "label": "Balance",
+                "placeholder": "0 (can be negative)"
+            },
+            "status": {
+                "label": "Status",
+                "placeholder": "Select status",
+                "in_treatment": "In treatment",
+                "completed": "Treatment completed"
+            }
+        },
+        "add": {
+            "title": "Add Patient"
+        },
+        "edit": {
+            "title": "Edit Patient",
+            "notFound": "Patient not found",
+            "backToPatients": "Back to Patients"
+        },
+        "table": {
+            "name": "Name",
+            "type": "Type",
+            "age": "Age",
+            "phone": "Phone",
+            "balance": "Balance",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "errors": {
+            "nameRequired": "Name is required",
+            "ageRequired": "Age is required",
+            "ageMin": "Age must be at least 1",
+            "phoneRequired": "Phone is required",
+            "statusRequired": "Status is required"
+        }
+    },
+    "reEvaluation": {
+        "list": {
+            "title": "Re-evaluation appointments",
+            "searchPlaceholder": "Search...",
+            "addAppointment": "Add appointment",
+            "filterByType": "Patient type",
+            "filterByStatus": "Status",
+            "filterAll": "All",
+            "typeInternal": "Internal",
+            "typeExternal": "External",
+            "statusScheduled": "Scheduled",
+            "statusCompleted": "Completed",
+            "statusCancelled": "Cancelled"
+        },
+        "form": {
+            "patient": {
+                "label": "Patient",
+                "placeholder": "Select patient"
+            },
+            "patientType": {
+                "label": "Patient type",
+                "placeholder": "Select type",
+                "internal": "Internal",
+                "external": "External"
+            },
+            "reEvaluationAt": {
+                "label": "Re-evaluation date & time",
+                "placeholder": "Select date"
+            },
+            "status": {
+                "label": "Status",
+                "placeholder": "Select status",
+                "scheduled": "Scheduled",
+                "completed": "Completed",
+                "cancelled": "Cancelled"
+            },
+            "notes": {
+                "label": "Notes (optional)",
+                "placeholder": "e.g. First re-check"
+            }
+        },
+        "add": {
+            "title": "Add re-evaluation appointment"
+        },
+        "edit": {
+            "title": "Edit re-evaluation appointment",
+            "notFound": "Appointment not found",
+            "backToList": "Back to list"
+        },
+        "table": {
+            "patient": "Patient",
+            "patientType": "Type",
+            "reEvaluationAt": "Re-evaluation date",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "errors": {
+            "patientRequired": "Patient is required",
+            "patientTypeRequired": "Patient type is required",
+            "reEvaluationAtRequired": "Re-evaluation date is required",
+            "statusRequired": "Status is required"
+        }
+    },
+    "dailyRevenue": {
+        "list": {
+            "title": "Daily revenues",
+            "searchPlaceholder": "Search...",
+            "addEntry": "Add entry",
+            "filterByType": "Type",
+            "filterAll": "All",
+            "typeIncome": "Income",
+            "typeWithdrawal": "Withdrawal",
+            "paymentCash": "Cash",
+            "paymentCard": "Card",
+            "paymentTransfer": "Transfer",
+            "paymentOther": "Other"
+        },
+        "form": {
+            "type": {
+                "label": "Entry type",
+                "placeholder": "Select type",
+                "income": "Income (session fee)",
+                "withdrawal": "Withdrawal"
+            },
+            "patient": {
+                "label": "Patient",
+                "placeholder": "Select patient"
+            },
+            "amount": {
+                "label": "Amount",
+                "placeholder": "0"
+            },
+            "paymentMethod": {
+                "label": "Payment method",
+                "placeholder": "Select method",
+                "cash": "Cash",
+                "card": "Card",
+                "transfer": "Transfer",
+                "other": "Other"
+            },
+            "reason": {
+                "label": "Reason (for withdrawal)",
+                "placeholder": "e.g. Refund"
+            }
+        },
+        "add": {
+            "title": "Add revenue / withdrawal"
+        },
+        "table": {
+            "type": "Type",
+            "patient": "Patient",
+            "amount": "Amount",
+            "paymentMethod": "Payment method",
+            "balanceAfter": "Balance after",
+            "reason": "Reason",
+            "date": "Date"
+        },
+        "errors": {
+            "typeRequired": "Entry type is required",
+            "patientRequired": "Patient is required",
+            "amountRequired": "Amount is required",
+            "amountMin": "Amount must be greater than 0",
+            "paymentMethodRequired": "Payment method is required"
+        }
+    },
+    "receipts": {
+        "list": {
+            "title": "Receipts",
+            "searchPlaceholder": "Search receipts...",
+            "issueReceipt": "Issue receipt"
+        },
+        "form": {
+            "name": {
+                "label": "Name",
+                "placeholder": "Recipient or patient name"
+            },
+            "amount": {
+                "label": "Amount (numbers)",
+                "placeholder": "0"
+            },
+            "amountInLetters": {
+                "label": "Amount in letters",
+                "placeholder": "e.g. Five hundred pounds only"
+            },
+            "numberOfSessions": {
+                "label": "Number of sessions",
+                "placeholder": "0"
+            }
+        },
+        "add": {
+            "title": "Issue receipt"
+        },
+        "table": {
+            "name": "Name",
+            "amount": "Amount",
+            "amountInLetters": "Amount in letters",
+            "numberOfSessions": "Sessions",
+            "date": "Date"
+        },
+        "errors": {
+            "nameRequired": "Name is required",
+            "amountRequired": "Amount is required",
+            "amountMin": "Amount must be 0 or more",
+            "amountInLettersRequired": "Amount in letters is required",
+            "numberOfSessionsRequired": "Number of sessions is required",
+            "numberOfSessionsMin": "Number of sessions must be 0 or more"
+        }
+    },
+    "custody": {
+        "list": {
+            "title": "Custody table",
+            "searchPlaceholder": "Search...",
+            "addEntry": "Add entry",
+            "filterByType": "Type",
+            "filterAll": "All",
+            "typeDeposit": "Deposit",
+            "typeWithdrawal": "Withdrawal",
+            "dailyTotals": "Daily totals",
+            "depositsTotal": "Deposits total",
+            "withdrawalsTotal": "Withdrawals total",
+            "netTotal": "Net"
+        },
+        "form": {
+            "type": {
+                "label": "Type",
+                "placeholder": "Select type",
+                "deposit": "Deposit",
+                "withdrawal": "Withdrawal"
+            },
+            "amount": {
+                "label": "Amount",
+                "placeholder": "0"
+            },
+            "purpose": {
+                "label": "Purpose",
+                "placeholder": "e.g. Daily session fees"
+            },
+            "recipient": {
+                "label": "Recipient (for withdrawal)",
+                "placeholder": "e.g. Supplier name"
+            }
+        },
+        "add": {
+            "title": "Add deposit / withdrawal"
+        },
+        "table": {
+            "type": "Type",
+            "amount": "Amount",
+            "purpose": "Purpose",
+            "recipient": "Recipient",
+            "date": "Date"
+        },
+        "errors": {
+            "typeRequired": "Type is required",
+            "amountRequired": "Amount is required",
+            "amountMin": "Amount must be greater than 0",
+            "purposeRequired": "Purpose is required"
+        }
+    },
+    "patientBalance": {
+        "title": "Patient balance & history",
+        "selectPatient": "Select patient",
+        "selectPatientPlaceholder": "Choose a patient",
+        "currentBalance": "Current balance",
+        "historyTitle": "Deposit / withdrawal history",
+        "noPatientSelected": "Select a patient to view balance and history",
+        "table": {
+            "date": "Date",
+            "type": "Type",
+            "amount": "Amount",
+            "paymentMethod": "Payment method",
+            "balanceAfter": "Balance after",
+            "reason": "Reason"
+        },
+        "typeIncome": "Income",
+        "typeWithdrawal": "Withdrawal"
+    },
+    "inventory": {
+        "list": {
+            "title": "Center Warehouse",
+            "searchPlaceholder": "Search items...",
+            "addItem": "Add item",
+            "quickActions": "Quick actions",
+            "receiveStock": "Receive stock",
+            "issueItems": "Issue items",
+            "adjustQuantity": "Adjust quantity",
+            "recentMovements": "Recent movements",
+            "totalItems": "Total items",
+            "lowStockAlerts": "Low stock",
+            "filterByCategory": "Category",
+            "filterAll": "All",
+            "statusInStock": "In stock",
+            "statusLowStock": "Low stock"
+        },
+        "form": {
+            "name": {
+                "label": "Item name",
+                "placeholder": "e.g. Bandages (box)"
+            },
+            "code": {
+                "label": "Code / SKU",
+                "placeholder": "e.g. BAND-001"
+            },
+            "category": {
+                "label": "Category (optional)",
+                "placeholder": "e.g. Medical, Supplies"
+            },
+            "quantity": {
+                "label": "Quantity",
+                "placeholder": "0"
+            },
+            "unit": {
+                "label": "Unit",
+                "placeholder": "e.g. pcs, box, kg"
+            },
+            "minQuantity": {
+                "label": "Min. quantity (low-stock alert)",
+                "placeholder": "0"
+            }
+        },
+        "add": {
+            "title": "Add inventory item"
+        },
+        "edit": {
+            "title": "Edit inventory item",
+            "notFound": "Item not found",
+            "backToList": "Back to inventory"
+        },
+        "table": {
+            "name": "Name",
+            "code": "Code",
+            "category": "Category",
+            "quantity": "Quantity",
+            "unit": "Unit",
+            "minQuantity": "Min",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "errors": {
+            "nameRequired": "Name is required",
+            "codeRequired": "Code is required",
+            "quantityRequired": "Quantity is required",
+            "quantityMin": "Quantity must be 0 or more",
+            "unitRequired": "Unit is required",
+            "minQuantityMin": "Min quantity must be 0 or more"
+        },
+        "movement": {
+            "titleReceive": "Receive stock",
+            "titleIssue": "Issue items",
+            "titleAdjust": "Adjust quantity",
+            "item": "Item",
+            "quantity": "Quantity",
+            "takenBy": "Taken by / Received by",
+            "takenByPlaceholder": "e.g. Reception - Sara, Nurse - Ahmed",
+            "reason": "Reason (optional)",
+            "reasonPlaceholder": "e.g. New supply, Daily use",
+            "typeIn": "Receive",
+            "typeOut": "Issue",
+            "typeAdjustment": "Adjustment",
+            "quantityChangeError": "Enter a non-zero change (use minus to decrease)",
+            "quantityExceedsAvailable": "Quantity exceeds available stock",
+            "resultingQuantityNegative": "Resulting quantity cannot be negative"
+        },
+        "movementsTable": {
+            "date": "Date",
+            "item": "Item",
+            "type": "Type",
+            "quantity": "Qty",
+            "takenBy": "By",
+            "reason": "Reason",
+            "balanceAfter": "Balance after"
+        }
+    },
+    "doctorShifts": {
+        "list": {
+            "title": "Doctors' shifts (non-staff)",
+            "subtitle": "View shifts and amounts for accounting. Non-staff doctors only.",
+            "searchPlaceholder": "Search by doctor or notes...",
+            "dateFrom": "From date",
+            "dateTo": "To date",
+            "grandTotal": "Grand total"
+        },
+        "table": {
+            "date": "Date",
+            "doctor": "Doctor",
+            "shiftCount": "Shifts",
+            "valuePerShift": "Value per shift",
+            "total": "Total",
+            "notes": "Notes"
+        }
+    },
+    "sidebar": {
+        "dashboard": "Dashboard",
+        "dashboards": "Dashboards",
+        "dashboard1": "Dashboard 1",
+        "dashboard2": "Dashboard 2",
+        "dashboard3": "Dashboard 3",
+        "landingpage": "Landing Page",
+        "frontendPages": "Frontend Pages",
+        "homepage": "Homepage",
+        "aboutUs": "About Us",
+        "blog": "Blog",
+        "blogDetails": "Blog Details",
+        "contactUs": "Contact Us",
+        "portfolio": "Portfolio",
+        "pricing": "Pricing",
+        "nfAdmin": "NF Admin",
+        "reception": "Reception",
+        "administration": "Administration",
+        "patients": "Patients",
+        "reEvaluationAppointments": "Re-evaluation appointments",
+        "dailyRevenues": "Daily revenues",
+        "receipts": "Receipts",
+        "custody": "Custody table",
+        "patientBalance": "Patient balance & history",
+        "inventory": "Center Warehouse",
+        "doctorShifts": "Doctors' shifts",
+        "users": "Users",
+        "roles": "Roles",
+        "roomsAndSuites": "Rooms & Suites",
+        "complaints": "Complaints",
+        "apps": "Apps",
+        "ai": "AI",
+        "chat": "Chat",
+        "image": "Image",
+        "contacts": "Contacts",
+        "ecommerce": "Ecommerce",
+        "shop": "Shop",
+        "details": "Details",
+        "list": "List",
+        "checkout": "Checkout",
+        "addProduct": "Add Product",
+        "editProduct": "Edit Product",
+        "blogs": "Blogs",
+        "blogPost": "Blog Post",
+        "blogDetail": "Blog Detail",
+        "chats": "Chats",
+        "userProfile": "User Profile",
+        "profile": "Profile",
+        "followers": "Followers",
+        "friends": "Friends",
+        "gallery": "Gallery",
+        "invoice": "Invoice",
+        "create": "Create",
+        "edit": "Edit",
+        "notes": "Notes",
+        "calendar": "Calendar",
+        "email": "Email",
+        "tickets": "Tickets",
+        "kanban": "Kanban",
+        "pages": "Pages",
+        "accountSetting": "Account Setting",
+        "faq": "FAQ",
+        "rollBaseAccess": "Roll Base Access",
+        "integrations": "Integrations",
+        "apiKeys": "API Keys",
+        "widgets": "Widgets",
+        "cards": "Cards",
+        "banners": "Banners",
+        "charts": "Charts",
+        "icons": "Icons",
+        "iconifyIcons": "Iconify Icons",
+        "tables": "Tables",
+        "reactTables": "React Tables",
+        "basic": "Basic",
+        "dense": "Dense",
+        "sorting": "Sorting",
+        "filtering": "Filtering",
+        "pagination": "Pagination",
+        "rowSelection": "Row Selection",
+        "columnVisibility": "Column Visibility",
+        "editable": "Editable",
+        "sticky": "Sticky",
+        "dragDrop": "Drag & Drop",
+        "empty": "Empty",
+        "expanding": "Expanding",
+        "shadcnTable": "Shadcn Table",
+        "stripedRowTable": "Striped Row Table",
+        "hoverTable": "Hover Table",
+        "checkboxTable": "Checkbox Table",
+        "apexCharts": "Apex Charts",
+        "lineChart": "Line Chart",
+        "areaChart": "Area Chart",
+        "gradientChart": "Gradient Chart",
+        "candlestick": "Candlestick",
+        "column": "Column",
+        "doughnutPie": "Doughnut & Pie",
+        "radialbarRadar": "Radialbar & Radar",
+        "shadcnCharts": "Shadcn Charts",
+        "radarChart": "Radar Chart",
+        "barChart": "Bar Chart",
+        "forms": "Forms",
+        "formsElements": "Form Elements",
+        "formsLayouts": "Form Layouts",
+        "formsHorizontal": "Form Horizontal",
+        "formsVertical": "Form Vertical",
+        "formValidation": "Form Validation",
+        "formExamples": "Form Examples",
+        "repeaterForm": "Repeater Form",
+        "formWizard": "Form Wizard",
+        "formAddons": "Form Addons",
+        "select2": "Select2",
+        "autocomplete": "Autocomplete",
+        "dropzone": "Dropzone",
+        "shadcnFormUi": "Shadcn Form UI",
+        "button": "Button",
+        "input": "Input",
+        "select": "Select",
+        "checkbox": "Checkbox",
+        "radio": "Radio",
+        "combobox": "Combobox",
+        "command": "Command",
+        "shadcnUi": "Shadcn UI",
+        "badge": "Badge",
+        "dropdowns": "Dropdowns",
+        "dialogs": "Dialogs",
+        "alert": "Alert",
+        "breadcrumbs": "Breadcrumbs",
+        "carousel": "Carousel",
+        "card": "Card",
+        "datepicker": "Datepicker",
+        "collapsible": "Collapsible",
+        "skeleton": "Skeleton",
+        "avatar": "Avatar",
+        "tooltip": "Tooltip",
+        "accordion": "Accordion",
+        "tab": "Tab",
+        "progressbar": "Progressbar",
+        "drawer": "Drawer",
+        "headless": "Headless",
+        "headlessUiElements": "Headless UI Elements",
+        "dropdown": "Dropdown",
+        "disclosure": "Disclosure",
+        "dialog": "Dialog",
+        "popover": "Popover",
+        "tabs": "Tabs",
+        "transition": "Transition",
+        "headlessFormElements": "Headless Form Elements",
+        "buttons": "Buttons",
+        "fieldset": "Fieldset",
+        "listbox": "Listbox",
+        "radioGroup": "Radio Group",
+        "switch": "Switch",
+        "textarea": "Textarea",
+        "auth": "Auth",
+        "error": "Error",
+        "sideLogin": "Side Login",
+        "boxedLogin": "Boxed Login",
+        "sideRegister": "Side Register",
+        "boxedRegister": "Boxed Register",
+        "sideForgotPwd": "Side Forgot Pwd",
+        "boxedForgotPwd": "Boxed Forgot Pwd",
+        "sideTwoSteps": "Side Two Steps",
+        "boxedTwoSteps": "Boxed Two Steps",
+        "maintenance": "Maintenance",
+        "menu": "Menu",
+        "multiLevel": "Multi level",
+        "menuLevel": "Menu Level",
+        "level1": "Level 1",
+        "level11": "Level 1.1",
+        "level2": "Level 2",
+        "level21": "Level 2.1",
+        "level3": "Level 3",
+        "level31": "Level 3.1",
+        "moreOptions": "More Options",
+        "applications": "Applications",
+        "formOptions": "Form Options",
+        "tableVariations": "Table Variations",
+        "chartsSelection": "Charts Selection",
+        "widget": "Widget",
+        "authPages": "Authentication Pages",
+        "docsAndOthers": "Docs & Others",
+        "new": "New"
+    }
+}
