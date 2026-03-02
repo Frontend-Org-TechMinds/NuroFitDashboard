@@ -9,6 +9,7 @@ export interface User {
   phoneNumber?: string;
   /** For mock auth only; backend will hash */
   password?: string;
+  confirmPassword?: string;
   roleId: Role['id'];
   status: RbacUserStatus;
   /** Future multi-branch support */

@@ -132,6 +132,7 @@
     "common": {
         "actions": {
             "add": "Add",
+            "view": "View",
             "edit": "Edit",
             "delete": "Delete",
             "cancel": "Cancel",
@@ -230,6 +231,12 @@
                 "placeholderEdit": "Leave empty to keep current",
                 "keepCurrent": "(leave empty to keep current)"
             },
+            "confirmPassword": {
+                "label": "Confirm Password",
+                "placeholder": "Confirm password",
+                "placeholderEdit": "Leave empty to keep current",
+                "keepCurrent": "(leave empty to keep current)"
+            },
             "role": {
                 "label": "Role",
                 "placeholder": "Select role"
@@ -243,6 +250,9 @@
         },
         "add": {
             "title": "Add User"
+        },
+        "view": {
+            "title": "User details"
         },
         "edit": {
             "title": "Edit User",
@@ -309,10 +319,35 @@
             "notes": {
                 "label": "Notes (optional)",
                 "placeholder": "e.g. floor, equipment"
+            },
+            "images": {
+                "label": "Room / suite images",
+                "dropzoneHint": "Drag & drop images here or click to upload",
+                "delete": "Remove image"
+            },
+            "partitions": {
+                "label": "Partitions",
+                "roomLabel": "Room",
+                "partitionLabel": "Partition name",
+                "partitionPlaceholder": "e.g. Partition 1",
+                "addPartition": "Add partition",
+                "removePartition": "Remove partition"
             }
         },
         "add": {
             "title": "Add Room"
+        },
+        "view": {
+            "title": "Suite details",
+            "notFound": "Room not found",
+            "backToRooms": "Back to Rooms",
+            "details": "Details",
+            "partitions": "Partitions",
+            "notes": "Notes",
+            "gallery": "Gallery",
+            "noImages": "No images",
+            "noPartitions": "No partitions",
+            "noNotes": "No notes"
         },
         "edit": {
             "title": "Edit Room",
@@ -332,7 +367,9 @@
             "nameRequired": "Name is required",
             "typeRequired": "Room type is required",
             "bedCountMin": "Number of beds must be 0 or more",
-            "capacityMin": "Capacity must be at least 1"
+            "capacityMin": "Capacity must be at least 1",
+            "partitionNameRequired": "Partition name is required",
+            "atLeastOnePartition": "At least one partition is required"
         }
     },
     "complaints": {
@@ -386,6 +423,16 @@
         },
         "add": {
             "title": "Add Complaint"
+        },
+        "view": {
+            "title": "Complaint details",
+            "notFound": "Complaint not found",
+            "backToComplaints": "Back to Complaints",
+            "description": "Description",
+            "response": "Response / Resolution",
+            "noResponse": "No response yet",
+            "submittedAt": "Submitted",
+            "updatedAt": "Updated"
         },
         "edit": {
             "title": "Edit Complaint",
@@ -626,6 +673,10 @@
             "issueReceipt": "Issue receipt"
         },
         "form": {
+            "patient": {
+                "label": "Patient",
+                "placeholder": "Select patient"
+            },
             "name": {
                 "label": "Name",
                 "placeholder": "Recipient or patient name"
@@ -654,6 +705,7 @@
             "date": "Date"
         },
         "errors": {
+            "patientRequired": "Patient is required",
             "nameRequired": "Name is required",
             "amountRequired": "Amount is required",
             "amountMin": "Amount must be 0 or more",
@@ -845,6 +897,52 @@
             "notes": "Notes"
         }
     },
+    "doctor": {
+        "dailyCases": {
+            "title": "Daily cases",
+            "subtitle": "External cases from reception; internal from HR.",
+            "viewPatient": "View & report",
+            "noCases": "No cases today"
+        },
+        "patientDetail": {
+            "title": "Patient detail",
+            "fullData": "Full patient data",
+            "diagnosisAndReport": "Diagnosis & treatment report",
+            "treatingReports": "Treating doctors' reports"
+        },
+        "report": {
+            "titleInitial": "Diagnosis & treatment report",
+            "titleReEval": "Re-examination report",
+            "diagnosis": "Diagnosis",
+            "diagnosisPlaceholder": "Enter diagnosis...",
+            "treatmentReport": "Treatment report",
+            "treatmentReportPlaceholder": "Enter treatment report...",
+            "sessions": "Prescribed sessions",
+            "addSession": "Add session",
+            "sessionType": "Type",
+            "count": "Count",
+            "durationMinutes": "Duration (min)",
+            "notifySchedule": "Notify schedule coordinator (same day)",
+            "submit": "Save report",
+            "notifiedToast": "Schedule coordinator will be notified."
+        },
+        "sessionTypes": {
+            "gym": "Gym",
+            "hydrotherapy": "Hydrotherapy",
+            "functional": "Functional",
+            "physical": "Physical",
+            "speech": "Speech",
+            "bladder_rehab": "Bladder rehab",
+            "swallowing": "Swallowing",
+            "other": "Other"
+        },
+        "reEvaluation": {
+            "title": "Re-evaluation cases",
+            "subtitle": "Write re-examination report for scheduled re-evaluations.",
+            "writeReport": "Write report",
+            "reportAlreadySubmitted": "Report already submitted for this re-evaluation."
+        }
+    },
     "sidebar": {
         "dashboard": "Dashboard",
         "dashboards": "Dashboards",
@@ -871,6 +969,9 @@
         "patientBalance": "Patient balance & history",
         "inventory": "Center Warehouse",
         "doctorShifts": "Doctors' shifts",
+        "doctor": "Specialist Doctor",
+        "doctorDailyCases": "Daily cases",
+        "doctorReEvaluation": "Re-evaluation",
         "users": "Users",
         "roles": "Roles",
         "roomsAndSuites": "Rooms & Suites",

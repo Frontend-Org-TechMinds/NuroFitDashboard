@@ -13,6 +13,8 @@ const defaultValues: RoomFormValues = {
   capacity: 1,
   occupancyStatus: 'vacant',
   notes: '',
+  images: [],
+  partitions: [{ name: '' }],
 };
 
 function CreateRoomInner() {
@@ -40,6 +42,10 @@ function CreateRoomInner() {
         capacity: data.capacity,
         occupancyStatus: data.type === 'accommodation' ? data.occupancyStatus : undefined,
         notes: data.notes || undefined,
+        images: data.images?.length ? data.images : undefined,
+        partitions: data.partitions?.filter((p) => p.name.trim()).length
+          ? data.partitions.filter((p) => p.name.trim()).map((p) => ({ name: p.name.trim() }))
+          : undefined,
       });
       navigate('/admin/rooms');
     } finally {

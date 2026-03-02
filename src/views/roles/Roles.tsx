@@ -96,6 +96,12 @@ export default function RolesList() {
           <div className="flex justify-end gap-2">
             <Button variant="outline" size="sm" asChild>
               <Link to={`/admin/roles/edit/${info.row.original.id}`}>
+                <Icon icon="solar:eye-line-duotone" />
+                {t('common.actions.view')}
+              </Link>
+            </Button>
+            <Button variant="outline" size="sm" asChild>
+              <Link to={`/admin/roles/edit/${info.row.original.id}`}>
                 <Icon icon="solar:pen-new-square-line-duotone" />
                 {t('common.actions.edit')}
               </Link>
@@ -185,11 +191,11 @@ export default function RolesList() {
             </Button>
           </div>
 
-          {error ? (
+          {error && (
             <div className="p-4 border border-ld rounded-md text-error">
-              {t('common.table.loading')}
+              {error.message}
             </div>
-          ) : null}
+          )}
 
           <div className="text-bodytext border rounded-md border-ld overflow-hidden">
             <div className="overflow-x-auto">

@@ -171,6 +171,27 @@ const Menuitems = [
 
   {
     id: uniqueId(),
+    title: "sidebar.doctor",
+    icon: "solar:stethoscope-line-duotone",
+    href: "",
+    children: [
+      {
+        id: uniqueId(),
+        title: "sidebar.doctorDailyCases",
+        icon: "solar:clipboard-list-line-duotone",
+        href: "/doctor/daily-cases",
+      },
+      {
+        id: uniqueId(),
+        title: "sidebar.doctorReEvaluation",
+        icon: "solar:document-text-line-duotone",
+        href: "/doctor/re-evaluation",
+      },
+    ],
+  },
+
+  {
+    id: uniqueId(),
     title: "sidebar.apps",
     icon: "solar:widget-line-duotone",
     href: "",

@@ -18,12 +18,23 @@ export const ComplaintsContext = createContext<ComplaintsContextType | undefined
 
 const API_COMPLAINTS = '/api/complaints';
 
+/** Fetcher that returns mock data when API is unavailable (e.g. returns HTML). */
+const complaintsFetcher = async (
+  url: string
+): Promise<{ status: number; msg: string; data: Complaint[] }> => {
+  try {
+    return await getFetcher(url);
+  } catch {
+    return mockComplaintsRes;
+  }
+};
+
 export const ComplaintsProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { data, error, isLoading, mutate } = useSWR<{
     status: number;
     msg: string;
     data: Complaint[];
-  }>(API_COMPLAINTS, getFetcher, {
+  }>(API_COMPLAINTS, complaintsFetcher, {
     revalidateOnFocus: true,
     revalidateOnReconnect: true,
     fallbackData: mockComplaintsRes,

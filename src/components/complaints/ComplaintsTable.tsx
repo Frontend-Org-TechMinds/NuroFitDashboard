@@ -136,14 +136,14 @@ export function ComplaintsTable({
         header: () => <span>{t('complaints.table.author')}</span>,
         cell: (info) => <span className="font-medium">{info.getValue()}</span>,
       }),
-      columnHelper.accessor('subject', {
-        header: () => <span>{t('complaints.table.subject')}</span>,
-        cell: (info) => (
-          <span className="max-w-[200px] truncate block text-bodytext">
-            {info.getValue()}
-          </span>
-        ),
-      }),
+      // columnHelper.accessor('subject', {
+      //   header: () => <span>{t('complaints.table.subject')}</span>,
+      //   cell: (info) => (
+      //     <span className="max-w-[200px] truncate block text-bodytext">
+      //       {info.getValue()}
+      //     </span>
+      //   ),
+      // }),
       columnHelper.accessor('status', {
         header: () => <span>{t('complaints.table.status')}</span>,
         cell: (info) => (
@@ -173,6 +173,12 @@ export function ComplaintsTable({
         header: () => <span className="text-right">{t('complaints.table.actions')}</span>,
         cell: (info) => (
           <div className="flex justify-end gap-2 flex-wrap">
+            <Button variant="outline" size="sm" asChild>
+              <Link to={`/admin/complaints/${info.row.original.id}`}>
+                <Icon icon="solar:eye-line-duotone" />
+                {t('common.actions.view')}
+              </Link>
+            </Button>
             <Button
               variant="outline"
               size="sm"

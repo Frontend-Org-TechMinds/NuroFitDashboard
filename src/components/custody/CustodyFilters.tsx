@@ -27,7 +27,7 @@ export function CustodyFilters({
 
   return (
     <div className="flex flex-col md:flex-row md:items-center gap-3 justify-between">
-      <div className="flex items-center gap-2 w-full md:max-w-2xl flex-wrap">
+      <div className="flex items-center gap-2 w-full md:max-w-2xl flex-nowrap">
         <Input
           placeholder={t('custody.list.searchPlaceholder')}
           value={globalFilter}

@@ -171,6 +171,7 @@
     "common": {
         "actions": {
             "add": "إضافة",
+            "view": "عرض",
             "edit": "تعديل",
             "delete": "حذف",
             "cancel": "إلغاء",
@@ -269,6 +270,12 @@
                 "placeholderEdit": "اتركه فارغاً للاحتفاظ بالحالي",
                 "keepCurrent": "(اتركه فارغاً للاحتفاظ بالحالي)"
             },
+            "confirmPassword": {
+                "label": "تأكيد كلمة المرور",
+                "placeholder": "تأكيد كلمة المرور",
+                "placeholderEdit": "اتركه فارغاً للاحتفاظ بالحالي",
+                "keepCurrent": "(اتركه فارغاً للاحتفاظ بالحالي)"
+            },
             "role": {
                 "label": "الدور",
                 "placeholder": "اختر الدور"
@@ -282,6 +289,9 @@
         },
         "add": {
             "title": "إضافة مستخدم"
+        },
+        "view": {
+            "title": "تفاصيل المستخدم"
         },
         "edit": {
             "title": "تعديل المستخدم",
@@ -348,10 +358,35 @@
             "notes": {
                 "label": "ملاحظات (اختياري)",
                 "placeholder": "مثال: الطابق، المعدات"
+            },
+            "images": {
+                "label": "صور الغرفة / الجناح",
+                "dropzoneHint": "اسحب الصور هنا أو انقر للرفع",
+                "delete": "إزالة الصورة"
+            },
+            "partitions": {
+                "label": "الأقسام الفرعية",
+                "roomLabel": "الغرفة",
+                "partitionLabel": "اسم القسم",
+                "partitionPlaceholder": "مثال: قسم 1",
+                "addPartition": "إضافة قسم",
+                "removePartition": "إزالة قسم"
             }
         },
         "add": {
             "title": "إضافة غرفة"
+        },
+        "view": {
+            "title": "تفاصيل الجناح",
+            "notFound": "الغرفة غير موجودة",
+            "backToRooms": "العودة إلى الغرف",
+            "details": "التفاصيل",
+            "partitions": "الأقسام الفرعية",
+            "notes": "ملاحظات",
+            "gallery": "المعرض",
+            "noImages": "لا توجد صور",
+            "noPartitions": "لا أقسام فرعية",
+            "noNotes": "لا ملاحظات"
         },
         "edit": {
             "title": "تعديل الغرفة",
@@ -371,7 +406,9 @@
             "nameRequired": "الاسم مطلوب",
             "typeRequired": "نوع الغرفة مطلوب",
             "bedCountMin": "عدد الأسرة يجب أن يكون 0 أو أكثر",
-            "capacityMin": "السعة يجب أن تكون 1 على الأقل"
+            "capacityMin": "السعة يجب أن تكون 1 على الأقل",
+            "partitionNameRequired": "اسم القسم مطلوب",
+            "atLeastOnePartition": "قسم واحد على الأقل مطلوب"
         }
     },
     "complaints": {
@@ -425,6 +462,16 @@
         },
         "add": {
             "title": "إضافة شكوى"
+        },
+        "view": {
+            "title": "تفاصيل الشكوى",
+            "notFound": "الشكوى غير موجودة",
+            "backToComplaints": "العودة إلى الشكاوى",
+            "description": "الوصف",
+            "response": "الرد / الحل",
+            "noResponse": "لا يوجد رد بعد",
+            "submittedAt": "تاريخ التقديم",
+            "updatedAt": "آخر تحديث"
         },
         "edit": {
             "title": "تعديل الشكوى",
@@ -665,6 +712,10 @@
             "issueReceipt": "إصدار إيصال"
         },
         "form": {
+            "patient": {
+                "label": "المريض",
+                "placeholder": "اختر المريض"
+            },
             "name": {
                 "label": "الاسم",
                 "placeholder": "اسم المستلم أو المريض"
@@ -693,6 +744,7 @@
             "date": "التاريخ"
         },
         "errors": {
+            "patientRequired": "المريض مطلوب",
             "nameRequired": "الاسم مطلوب",
             "amountRequired": "المبلغ مطلوب",
             "amountMin": "المبلغ يجب أن يكون 0 أو أكثر",
@@ -884,6 +936,52 @@
             "notes": "ملاحظات"
         }
     },
+    "doctor": {
+        "dailyCases": {
+            "title": "الحالات اليومية",
+            "subtitle": "حالات خارجية من الاستقبال؛ داخلية من الموارد البشرية.",
+            "viewPatient": "عرض وتقرير",
+            "noCases": "لا توجد حالات اليوم"
+        },
+        "patientDetail": {
+            "title": "تفاصيل المريض",
+            "fullData": "بيانات المريض الكاملة",
+            "diagnosisAndReport": "التشخيص وتقرير العلاج",
+            "treatingReports": "تقارير الأطباء المعالجين"
+        },
+        "report": {
+            "titleInitial": "التشخيص وتقرير العلاج",
+            "titleReEval": "تقرير إعادة الفحص",
+            "diagnosis": "التشخيص",
+            "diagnosisPlaceholder": "أدخل التشخيص...",
+            "treatmentReport": "تقرير العلاج",
+            "treatmentReportPlaceholder": "أدخل تقرير العلاج...",
+            "sessions": "الجلسات الموصى بها",
+            "addSession": "إضافة جلسة",
+            "sessionType": "النوع",
+            "count": "العدد",
+            "durationMinutes": "المدة (دقيقة)",
+            "notifySchedule": "إشعار منسق الجدول (نفس اليوم)",
+            "submit": "حفظ التقرير",
+            "notifiedToast": "سيتم إشعار منسق الجدول."
+        },
+        "sessionTypes": {
+            "gym": "الجيم",
+            "hydrotherapy": "العلاج المائي",
+            "functional": "وظيفي",
+            "physical": "طبيعي",
+            "speech": "نطق",
+            "bladder_rehab": "إعادة تأهيل المثانة",
+            "swallowing": "البلع",
+            "other": "أخرى"
+        },
+        "reEvaluation": {
+            "title": "حالات إعادة التقييم",
+            "subtitle": "كتابة تقرير إعادة الفحص للمواعيد المجدولة.",
+            "writeReport": "كتابة التقرير",
+            "reportAlreadySubmitted": "تم إرسال التقرير مسبقاً لهذه إعادة التقييم."
+        }
+    },
     "sidebar": {
         "dashboard": "لوحة التحكم",
         "dashboards": "لوحات المعلومات",
@@ -910,6 +1008,9 @@
         "patientBalance": "رصيد المريض والسجل",
         "inventory": "مستودع المركز",
         "doctorShifts": "شيفتات الأطباء",
+        "doctor": "الطبيب المختص",
+        "doctorDailyCases": "الحالات اليومية",
+        "doctorReEvaluation": "إعادة التقييم",
         "users": "المستخدمون",
         "roles": "الأدوار",
         "roomsAndSuites": "الغرف والأجنحة",

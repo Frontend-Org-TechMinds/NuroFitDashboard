@@ -4,6 +4,12 @@ export type RoomType = 'accommodation' | 'session';
 /** Occupancy for accommodation rooms */
 export type OccupancyStatus = 'vacant' | 'occupied' | 'partial';
 
+/** Partition (sub-area) inside a room/suite */
+export interface Partition {
+  id?: string;
+  name: string;
+}
+
 export interface Room {
   id: string;
   name: string;
@@ -17,6 +23,10 @@ export interface Room {
   occupancyStatus?: OccupancyStatus;
   /** Optional notes (e.g. floor, equipment) */
   notes?: string;
+  /** Image URLs or data URLs for room/suite photos */
+  images?: string[];
+  /** Partitions (e.g. Partition 1, Partition 2) inside this room */
+  partitions?: Partition[];
   /** Future: branchId for multi-branch */
   branchId?: string;
   createdAt?: string;

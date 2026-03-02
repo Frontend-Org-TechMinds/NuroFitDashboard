@@ -121,7 +121,7 @@ Use these as the main “content” of the project when building modules and per
 - View **re-evaluation** cases and write re-examination report (same flow as initial).
 - If sessions are defined, **notify** schedule coordinator for the same day.
 - View **treating doctors’ reports** (if any).
-- **Chat** with other roles.
+
 
 ### 4.4 Schedule Coordinator (Dashboard)
 

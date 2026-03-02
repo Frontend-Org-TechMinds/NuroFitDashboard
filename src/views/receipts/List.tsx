@@ -1,13 +1,14 @@
 import { useContext, useState } from 'react';
-import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { Icon } from '@iconify/react';
 import BreadcrumbComp from 'src/layouts/full/shared/breadcrumb/BreadcrumbComp';
 import TitleCard from 'src/components/shared/TitleBorderCard';
 import { Button } from 'src/components/ui/button';
 import { ReceiptsProvider, ReceiptsContext } from 'src/context/receiptContext';
+import { PatientsProvider } from 'src/context/patientContext';
 import { ReceiptsTable } from 'src/components/receipts/ReceiptsTable';
 import { ReceiptFilters } from 'src/components/receipts/ReceiptFilters';
+import { ReceiptDialog } from 'src/components/receipts/ReceiptDialog';
 
 function ReceiptsListInner() {
   const { t } = useTranslation();
@@ -15,6 +16,7 @@ function ReceiptsListInner() {
   if (!ctx) throw new Error('ReceiptsListInner must be used within ReceiptsProvider');
   const { receipts, loading, error } = ctx;
   const [globalFilter, setGlobalFilter] = useState('');
+  const [createDialogOpen, setCreateDialogOpen] = useState(false);
 
   const BCrumb = [
     { to: '/', title: t('home') },
@@ -32,17 +34,15 @@ function ReceiptsListInner() {
               globalFilter={globalFilter}
               onGlobalFilterChange={setGlobalFilter}
             />
-            <Button asChild>
-              <Link to="/reception/receipts/create">
-                <Icon icon="solar:add-circle-line-duotone" />
-                {t('receipts.list.issueReceipt')}
-              </Link>
+            <Button onClick={() => setCreateDialogOpen(true)}>
+              <Icon icon="solar:add-circle-line-duotone" />
+              {t('receipts.list.issueReceipt')}
             </Button>
           </div>
 
           {error ? (
             <div className="p-4 border border-ld rounded-md text-error">
-              {t('common.table.loading')}
+              {error.message}
             </div>
           ) : null}
 
@@ -60,6 +60,10 @@ function ReceiptsListInner() {
             )}
           </div>
         </div>
+        <ReceiptDialog
+          open={createDialogOpen}
+          onOpenChange={setCreateDialogOpen}
+        />
       </TitleCard>
     </>
   );
@@ -68,7 +72,9 @@ function ReceiptsListInner() {
 export default function ReceiptsList() {
   return (
     <ReceiptsProvider>
-      <ReceiptsListInner />
+      <PatientsProvider>
+        <ReceiptsListInner />
+      </PatientsProvider>
     </ReceiptsProvider>
   );
 }

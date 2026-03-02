@@ -1,3 +1,4 @@
+import { useContext } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -12,9 +13,17 @@ import {
 } from 'src/components/ui/form';
 import { Input } from 'src/components/ui/input';
 import { Button } from 'src/components/ui/button';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from 'src/components/ui/select';
+import { PatientsContext } from 'src/context/patientContext';
 
 export interface ReceiptFormValues {
-  name: string;
+  patientId: string;
   amount: number;
   amountInLetters: string;
   numberOfSessions: number;
@@ -34,9 +43,11 @@ export function ReceiptForm({
   onSubmit,
 }: ReceiptFormProps) {
   const { t } = useTranslation();
+  const patientsCtx = useContext(PatientsContext);
+  const patients = patientsCtx?.patients ?? [];
 
   const formSchema = z.object({
-    name: z.string().min(1, t('receipts.errors.nameRequired')),
+    patientId: z.string().min(1, t('receipts.errors.patientRequired')),
     amount: z
       .number({ invalid_type_error: t('receipts.errors.amountRequired') })
       .min(0, t('receipts.errors.amountMin')),
@@ -60,17 +71,24 @@ export function ReceiptForm({
       <form onSubmit={form.handleSubmit(handleSubmit)} className="grid gap-6">
         <FormField
           control={form.control}
-          name="name"
+          name="patientId"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>{t('receipts.form.name.label')}</FormLabel>
-              <FormControl>
-                <Input
-                  {...field}
-                  placeholder={t('receipts.form.name.placeholder')}
-                  className="h-10"
-                />
-              </FormControl>
+              <FormLabel>{t('receipts.form.patient.label')}</FormLabel>
+              <Select onValueChange={field.onChange} value={field.value}>
+                <FormControl>
+                  <SelectTrigger className="h-10">
+                    <SelectValue placeholder={t('receipts.form.patient.placeholder')} />
+                  </SelectTrigger>
+                </FormControl>
+                <SelectContent>
+                  {patients.map((p) => (
+                    <SelectItem key={p.id} value={p.id}>
+                      {p.name}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
               <FormMessage />
             </FormItem>
           )}

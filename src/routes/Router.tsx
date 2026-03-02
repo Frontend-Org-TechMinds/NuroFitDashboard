@@ -63,19 +63,21 @@ const Integrations = Loadable(lazy(() => import('../views/pages/integrations/Int
 const ApiKeys = Loadable(lazy(() => import('../views/pages/api-keys/ApiKeys')));
 
 // admin (NF) — views under views/users and views/roles
-const AdminUsers = Loadable(lazy(() => import('../views/users/Users')));
-const AdminUsersAdd = Loadable(lazy(() => import('../views/users/AddUser')));
-const AdminUsersEdit = Loadable(lazy(() => import('../views/users/EditUser')));
 const AdminRoles = Loadable(lazy(() => import('../views/roles/Roles')));
 const AdminRolesAdd = Loadable(lazy(() => import('../views/roles/AddRole')));
 const AdminRolesEdit = Loadable(lazy(() => import('../views/roles/EditRole')));
+const AdminUsers = Loadable(lazy(() => import('../views/users/Users')));
+const AdminUsersAdd = Loadable(lazy(() => import('../views/users/AddUser')));
+const AdminUsersEdit = Loadable(lazy(() => import('../views/users/EditUser')));
 // NF Rooms & Suites / Partitions
 const AdminRoomsList = Loadable(lazy(() => import('../views/rooms/List')));
 const AdminRoomsCreate = Loadable(lazy(() => import('../views/rooms/Create')));
+const AdminRoomsView = Loadable(lazy(() => import('../views/rooms/View')));
 const AdminRoomsEdit = Loadable(lazy(() => import('../views/rooms/Edit')));
 // Complaints
 const AdminComplaintsList = Loadable(lazy(() => import('../views/complaints/List')));
 const AdminComplaintsCreate = Loadable(lazy(() => import('../views/complaints/Create')));
+const AdminComplaintsView = Loadable(lazy(() => import('../views/complaints/View')));
 const AdminComplaintsEdit = Loadable(lazy(() => import('../views/complaints/Edit')));
 
 // Reception — Patients
@@ -91,10 +93,8 @@ const ReceptionDailyRevenueList = Loadable(lazy(() => import('../views/dailyReve
 const ReceptionDailyRevenueCreate = Loadable(lazy(() => import('../views/dailyRevenue/Create')));
 // Reception — Receipts
 const ReceptionReceiptsList = Loadable(lazy(() => import('../views/receipts/List')));
-const ReceptionReceiptsCreate = Loadable(lazy(() => import('../views/receipts/Create')));
 // Reception — Custody table
 const ReceptionCustodyList = Loadable(lazy(() => import('../views/custody/List')));
-const ReceptionCustodyCreate = Loadable(lazy(() => import('../views/custody/Create')));
 // Reception — Patient balance & history
 const ReceptionPatientBalance = Loadable(lazy(() => import('../views/patientBalance/PatientBalance')));
 // Reception — Center inventory
@@ -103,6 +103,11 @@ const ReceptionInventoryCreate = Loadable(lazy(() => import('../views/inventory/
 const ReceptionInventoryEdit = Loadable(lazy(() => import('../views/inventory/Edit')));
 // Reception — Doctors' shifts (non-staff) for accounting
 const ReceptionDoctorShiftsList = Loadable(lazy(() => import('../views/doctorShifts/List')));
+// Specialist Doctor — each page in its own folder
+const DoctorDailyCases = Loadable(lazy(() => import('../views/dailyCases/DailyCases')));
+const DoctorPatientDetail = Loadable(lazy(() => import('../views/doctorPatientDetail/PatientDetail')));
+const DoctorReEvaluationList = Loadable(lazy(() => import('../views/doctorReEvaluation/List')));
+const DoctorReEvaluationReport = Loadable(lazy(() => import('../views/doctorReEvaluation/Report')));
 
 // widget
 const WidgetCards = Loadable(lazy(() => import('../views/widgets/cards/WidgetCards')));
@@ -269,18 +274,20 @@ const Router = [
       { path: '/theme-pages/apikey', element: <ApiKeys /> },
 
       // NF Admin
-      { path: '/admin/users', element: <AdminUsers /> },
-      { path: '/admin/users/add', element: <AdminUsersAdd /> },
-      { path: '/admin/users/edit/:id', element: <AdminUsersEdit /> },
       { path: '/admin/roles', element: <AdminRoles /> },
       { path: '/admin/roles/add', element: <AdminRolesAdd /> },
       { path: '/admin/roles/edit/:id', element: <AdminRolesEdit /> },
+      { path: '/admin/users', element: <AdminUsers /> },
+      { path: '/admin/users/add', element: <AdminUsersAdd /> },
+      { path: '/admin/users/edit/:id', element: <AdminUsersEdit /> },
       { path: '/admin/rooms', element: <AdminRoomsList /> },
       { path: '/admin/rooms/create', element: <AdminRoomsCreate /> },
+      { path: '/admin/rooms/:id', element: <AdminRoomsView /> },
       { path: '/admin/rooms/:id/edit', element: <AdminRoomsEdit /> },
       { path: '/admin/complaints', element: <AdminComplaintsList /> },
       { path: '/admin/complaints/create', element: <AdminComplaintsCreate /> },
       { path: '/admin/complaints/:id/edit', element: <AdminComplaintsEdit /> },
+      { path: '/admin/complaints/:id', element: <AdminComplaintsView /> },
 
       // Reception
       { path: '/reception/patients', element: <ReceptionPatientsList /> },
@@ -292,14 +299,20 @@ const Router = [
       { path: '/reception/daily-revenue', element: <ReceptionDailyRevenueList /> },
       { path: '/reception/daily-revenue/create', element: <ReceptionDailyRevenueCreate /> },
       { path: '/reception/receipts', element: <ReceptionReceiptsList /> },
-      { path: '/reception/receipts/create', element: <ReceptionReceiptsCreate /> },
+      { path: '/reception/receipts/create', element: <Navigate to="/reception/receipts" replace /> },
       { path: '/reception/custody', element: <ReceptionCustodyList /> },
-      { path: '/reception/custody/create', element: <ReceptionCustodyCreate /> },
+      { path: '/reception/custody/create', element: <Navigate to="/reception/custody" replace /> },
       { path: '/reception/patient-balance', element: <ReceptionPatientBalance /> },
       { path: '/reception/inventory', element: <ReceptionInventoryList /> },
       { path: '/reception/inventory/create', element: <ReceptionInventoryCreate /> },
       { path: '/reception/inventory/:id/edit', element: <ReceptionInventoryEdit /> },
       { path: '/reception/doctor-shifts', element: <ReceptionDoctorShiftsList /> },
+
+      // Specialist Doctor
+      { path: '/doctor/daily-cases', element: <DoctorDailyCases /> },
+      { path: '/doctor/patients/:id', element: <DoctorPatientDetail /> },
+      { path: '/doctor/re-evaluation', element: <DoctorReEvaluationList /> },
+      { path: '/doctor/re-evaluation/:id/report', element: <DoctorReEvaluationReport /> },
 
       { path: '/widgets/cards', element: <WidgetCards /> },
       { path: '/widgets/banners', element: <WidgetBanners /> },

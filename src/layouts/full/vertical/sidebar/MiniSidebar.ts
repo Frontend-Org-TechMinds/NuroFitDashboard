@@ -22,6 +22,11 @@ const Miniicons: MiniiconsType[] = [
     tooltip: "sidebar.reception",
   },
   {
+    id: 14,
+    icon: "solar:stethoscope-line-duotone",
+    tooltip: "sidebar.doctor",
+  },
+  {
     id: 2,
     icon: "solar:clapperboard-text-line-duotone",
     tooltip: "sidebar.apps",

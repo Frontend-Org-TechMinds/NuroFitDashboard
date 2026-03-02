@@ -112,6 +112,12 @@ export function RoomsTable({
         cell: (info) => (
           <div className="flex justify-end gap-2">
             <Button variant="outline" size="sm" asChild>
+              <Link to={`/admin/rooms/${info.row.original.id}`}>
+                <Icon icon="solar:eye-line-duotone" />
+                {t('common.actions.view')}
+              </Link>
+            </Button>
+            <Button variant="outline" size="sm" asChild>
               <Link to={`/admin/rooms/${info.row.original.id}/edit`}>
                 <Icon icon="solar:pen-new-square-line-duotone" />
                 {t('common.actions.edit')}

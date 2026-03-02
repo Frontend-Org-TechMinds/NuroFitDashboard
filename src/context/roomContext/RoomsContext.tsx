@@ -18,10 +18,21 @@ export const RoomsContext = createContext<RoomsContextType | undefined>(undefine
 
 const API_ROOMS = '/api/nf/rooms';
 
+/** Fetcher that returns mock data when API is unavailable (e.g. returns HTML). */
+const roomsFetcher = async (
+  url: string
+): Promise<{ status: number; msg: string; data: Room[] }> => {
+  try {
+    return await getFetcher(url);
+  } catch {
+    return mockRoomsRes;
+  }
+};
+
 export const RoomsProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { data, error, isLoading, mutate } = useSWR<{ status: number; msg: string; data: Room[] }>(
     API_ROOMS,
-    getFetcher,
+    roomsFetcher,
     {
       revalidateOnFocus: true,
       revalidateOnReconnect: true,

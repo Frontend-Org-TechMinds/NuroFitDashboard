@@ -67,9 +67,7 @@ export function RoleForm({
   const { t } = useTranslation();
 
   const formSchema = z.object({
-    id: isEdit
-      ? z.string().optional()
-      : z.string().min(1, t('roles.errors.idRequired')),
+    id: z.string().optional(),
     name: z.string().min(1, t('roles.errors.nameRequired')),
     description: z.string().optional(),
     permissionKeys: z.array(z.string()).default([]),
@@ -183,26 +181,6 @@ export function RoleForm({
               </FormItem>
             )}
           />
-          {!isEdit && (
-            <FormField
-              control={form.control}
-              name="id"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>{t('roles.form.id.label')}</FormLabel>
-                  <FormControl>
-                    <Input
-                      {...field}
-                      placeholder={t('roles.form.id.placeholder')}
-                      className="h-10"
-                    />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-          )}
-        </div>
 
         <FormField
           control={form.control}
@@ -221,6 +199,8 @@ export function RoleForm({
             </FormItem>
           )}
         />
+        </div>
+
 
         {/* Permissions section */}
         <div className="space-y-3">

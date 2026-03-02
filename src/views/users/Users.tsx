@@ -36,6 +36,7 @@ import { deleteFetcher, getFetcher, patchFetcher } from 'src/api/globalFetcher';
 import type { User } from 'src/types/admin';
 import type { RolesApiResponse, UsersApiResponse } from './types';
 import { useConfirmDelete } from 'src/hooks/useConfirmDelete';
+import { UserViewDialog } from 'src/components/users/UserViewDialog';
 import { mockUsersRes, mockRoleNames } from './mockData';
 import { t } from 'i18next';
 
@@ -50,6 +51,8 @@ const BCrumb = [
 export default function UsersList() {
   const { t } = useTranslation();
   const [globalFilter, setGlobalFilter] = useState('');
+  const [viewUser, setViewUser] = useState<User | null>(null);
+  const [viewDialogOpen, setViewDialogOpen] = useState(false);
   const { confirmDelete, ConfirmDialog } = useConfirmDelete();
 
   const {
@@ -121,6 +124,17 @@ export default function UsersList() {
         header: () => <span className="text-right">{t('users.table.actions')}</span>,
         cell: (info) => (
           <div className="flex justify-end gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => {
+                setViewUser(info.row.original);
+                setViewDialogOpen(true);
+              }}
+            >
+              <Icon icon="solar:eye-line-duotone" />
+              {t('common.actions.view')}
+            </Button>
             <Button variant="outline" size="sm" asChild>
               <Link to={`/admin/users/edit/${info.row.original.id}`}>
                 <Icon icon="solar:pen-new-square-line-duotone" />
@@ -231,11 +245,11 @@ export default function UsersList() {
             </Button>
           </div>
 
-          {usersError ? (
+          {usersError && (
             <div className="p-4 border border-ld rounded-md text-error">
-              {t('common.table.loading')}
+              {usersError.message}
             </div>
-          ) : null}
+          )}
 
           <div className="text-bodytext border rounded-md border-ld overflow-hidden">
             <div className="overflow-x-auto">
@@ -371,6 +385,12 @@ export default function UsersList() {
           </Button>
         </div>
       </TitleCard>
+      <UserViewDialog
+        user={viewUser}
+        open={viewDialogOpen}
+        onOpenChange={setViewDialogOpen}
+        roleName={viewUser ? roleNameById.get(String(viewUser.roleId)) ?? String(viewUser.roleId) : ''}
+      />
       <ConfirmDialog />
     </>
   );

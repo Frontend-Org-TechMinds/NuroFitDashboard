@@ -49,7 +49,7 @@ function PatientsListInner() {
 
           {error && (
             <div className="p-4 border border-ld rounded-md text-error">
-              {t('common.table.loading')}
+              {error.message}
             </div>
           )}
 

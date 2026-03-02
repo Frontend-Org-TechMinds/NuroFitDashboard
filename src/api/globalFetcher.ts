@@ -1,11 +1,19 @@
 // SWR fetcher function
 
+const parseJson = (res: Response) => {
+  const contentType = res.headers.get('content-type') ?? '';
+  if (!contentType.includes('application/json')) {
+    throw new Error('Server returned non-JSON (e.g. HTML). API may be unavailable.');
+  }
+  return res.json();
+};
+
 const getFetcher = (url: any) =>
-  fetch(url).then((res) => {    
+  fetch(url).then((res) => {
     if (!res.ok) {
       throw new Error('Failed to fetch the data');
     }
-    return res.json();
+    return parseJson(res);
   });
 
 const postFetcher = (url: string, arg: any) =>
@@ -17,7 +25,7 @@ const postFetcher = (url: string, arg: any) =>
     if (!res.ok) {
       throw new Error('Failed to post data');
     }
-    return res.json();
+    return parseJson(res);
   });
 
 const putFetcher = (url: string, arg: any) =>
@@ -29,7 +37,7 @@ const putFetcher = (url: string, arg: any) =>
     if (!res.ok) {
       throw new Error('Failed to updated data');
     }
-    return res.json();
+    return parseJson(res);
   });
 
 const patchFetcher = (url: string, arg: any) =>
@@ -41,7 +49,7 @@ const patchFetcher = (url: string, arg: any) =>
     if (!res.ok) {
       throw new Error('Failed to updated data');
     }
-    return res.json();
+    return parseJson(res);
   });
 
 const deleteFetcher = (url: string, arg: any) =>
@@ -53,7 +61,7 @@ const deleteFetcher = (url: string, arg: any) =>
     if (!res.ok) {
       throw new Error('Failed to delete data');
     }
-    return res.json();
+    return parseJson(res);
   });
 
 export { getFetcher, postFetcher, putFetcher, deleteFetcher, patchFetcher };

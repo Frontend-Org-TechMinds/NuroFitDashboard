@@ -53,8 +53,12 @@ export function UserForm({
     password: isEdit
       ? z.string().optional()
       : z.string().min(1, t('users.errors.passwordRequired')),
+    confirmPassword: z.string().min(1, t('users.errors.confirmPasswordRequired')),
     roleId: z.string().min(1, t('users.errors.roleRequired')),
     status: z.enum(['active', 'blocked']),
+  }).refine((data) => data.password === data.confirmPassword, {
+    path: ['confirmPassword'],
+    message: t('users.errors.passwordMismatch'),
   });
 
   const form = useForm<UserFormValues>({
@@ -114,33 +118,48 @@ export function UserForm({
             </FormItem>
           )}
         />
-
-        <FormField
-          control={form.control}
-          name="password"
-          render={({ field }) => (
-            <FormItem>
-              <FormLabel>
-                {t('users.form.password.label')}{' '}
-                {isEdit && <span className="text-muted-foreground text-xs">
-                  ({t('users.form.password.keepCurrent')})
-                </span>}
-              </FormLabel>
-              <FormControl>
-                <Input
-                  type="password"
-                  {...field}
-                  placeholder={
-                    isEdit
-                      ? t('users.form.password.placeholderEdit')
-                      : t('users.form.password.placeholder')
-                  }
-                />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )}
-        />
+        <div className="grid gap-4 sm:grid-cols-2">
+          
+          <FormField
+            control={form.control}
+            name="password"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>
+                  {t('users.form.password.label')}{' '}
+                  {isEdit && <span className="text-muted-foreground text-xs">
+                    ({t('users.form.password.keepCurrent')})
+                  </span>}
+                </FormLabel>
+                <FormControl>
+                  <Input
+                    type="password"
+                    {...field}
+                    placeholder={
+                      isEdit
+                        ? t('users.form.password.placeholderEdit')
+                        : t('users.form.password.placeholder')
+                    }
+                  />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          <FormField
+            control={form.control}
+            name="confirmPassword"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>{t('users.form.confirmPassword.label')}</FormLabel>
+                <FormControl>
+                  <Input type="password" {...field} placeholder={t('users.form.confirmPassword.placeholder')} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <FormField

@@ -126,16 +126,16 @@ const SidebarContent: MenuItem[] = [
         heading: "sidebar.administration",
         children: [
           {
-            name: "sidebar.users",
-            icon: "solar:users-group-rounded-line-duotone",
-            id: uniqueId(),
-            url: "/admin/users",
-          },
-          {
             name: "sidebar.roles",
             icon: "solar:shield-user-line-duotone",
             id: uniqueId(),
             url: "/admin/roles",
+          },
+          {
+            name: "sidebar.users",
+            icon: "solar:users-group-rounded-line-duotone",
+            id: uniqueId(),
+            url: "/admin/users",
           },
           {
             name: "sidebar.roomsAndSuites",
@@ -208,6 +208,30 @@ const SidebarContent: MenuItem[] = [
             icon: "solar:calendar-date-line-duotone",
             id: uniqueId(),
             url: "/reception/doctor-shifts",
+          },
+        ],
+      },
+    ],
+  },
+
+  {
+    id: 14,
+    name: "sidebar.doctor",
+    items: [
+      {
+        heading: "sidebar.doctor",
+        children: [
+          {
+            name: "sidebar.doctorDailyCases",
+            icon: "solar:clipboard-list-line-duotone",
+            id: uniqueId(),
+            url: "/doctor/daily-cases",
+          },
+          {
+            name: "sidebar.doctorReEvaluation",
+            icon: "solar:document-text-line-duotone",
+            id: uniqueId(),
+            url: "/doctor/re-evaluation",
           },
         ],
       },

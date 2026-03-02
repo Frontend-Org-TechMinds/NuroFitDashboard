@@ -64,7 +64,7 @@ function InventoryListInner() {
       <BreadcrumbComp title={t('inventory.list.title')} items={BCrumb} />
       <div className="grid grid-cols-12 gap-7">
         <div className="col-span-12 sm:col-span-6 lg:col-span-3">
-          <CardBox className="p-5">
+          <CardBox className="p-5 mb-5">
             <div className="flex items-center gap-3">
               <div className="p-3 rounded-lg bg-primary/10 text-primary">
                 <Icon icon="solar:box-line-duotone" className="w-6 h-6" />
@@ -77,7 +77,7 @@ function InventoryListInner() {
           </CardBox>
         </div>
         <div className="col-span-12 sm:col-span-6 lg:col-span-3">
-          <CardBox className="p-5">
+          <CardBox className="p-5 mb-5">
             <div className="flex items-center gap-3">
               <div className="p-3 rounded-lg bg-warning/10 text-warning">
                 <Icon icon="solar:danger-triangle-line-duotone" className="w-6 h-6" />
